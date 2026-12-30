@@ -11,14 +11,16 @@ endfunction
 
 private function EnumTownHallBounty takes nothing returns nothing
     local force f = CreateForce()
-    call ForceAddAlliesWithSharedControl(f, GetEnumPlayer())
-    call AdjustPlayerStateBJ(100, GetEnumPlayer(), PLAYER_STATE_RESOURCE_GOLD)
+    local player owner = GetOwningPlayer(GetEnumUnit())
+    call ForceAddAlliesWithSharedControl(f, owner)
+    call AdjustPlayerStateBJ(100, owner, PLAYER_STATE_RESOURCE_GOLD)
     call ShowBountyTextTagForForce(f, GetUnitX(GetEnumUnit()), GetUnitY(GetEnumUnit()), 100)
-    call AdjustPlayerStateBJ(100, GetEnumPlayer(), PLAYER_STATE_RESOURCE_LUMBER)
+    call AdjustPlayerStateBJ(100, owner, PLAYER_STATE_RESOURCE_LUMBER)
     call ShowLumberTextTagForForce(f, GetUnitX(GetEnumUnit()), GetUnitY(GetEnumUnit()), 100)
     call ForceClear(f)
     call DestroyForce(f)
     set f = null
+    set owner = null
 endfunction
 
 private function BountyInTownHalls takes player whichPlayer returns nothing

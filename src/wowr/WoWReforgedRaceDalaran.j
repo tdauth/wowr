@@ -226,7 +226,7 @@ private function TriggerConditionUpgradeFinish takes nothing returns boolean
 endfunction
 
 private function EnumUpdateGoldMineAbilityLevel takes nothing returns nothing
-    call SetUnitAbilityLevel(GetEnumUnit(), GetPlayerTechCountSimple(UPG_DALARAN_GOLD, GetOwningPlayer(GetEnumUnit())), 'A0O3')
+    call SetUnitAbilityLevel(GetEnumUnit(), 'A0O3', GetPlayerTechCountSimple(UPG_DALARAN_GOLD, GetOwningPlayer(GetEnumUnit())))
 endfunction
 
 private function TriggerConditionResearchFinish takes nothing returns boolean
@@ -240,8 +240,8 @@ private function TriggerConditionResearchFinish takes nothing returns boolean
 endfunction
 
 private function TriggerConditionConstructFinish takes nothing returns boolean
-    if (GetUnitTypeId(GetConstructedStructure()) == DALARAN_HOUSING and GetUnitTypeId(GetConstructedStructure()) == DALARAN_MINE) then
-        call SetUnitAbilityLevel(GetTriggerUnit(), GetPlayerTechCountSimple(UPG_DALARAN_GOLD, GetOwningPlayer(GetConstructedStructure())), 'A0O3')
+    if (GetUnitTypeId(GetConstructedStructure()) == DALARAN_HOUSING or GetUnitTypeId(GetConstructedStructure()) == DALARAN_MINE) then
+        call SetUnitAbilityLevel(GetConstructedStructure(), 'A0O3', GetPlayerTechCountSimple(UPG_DALARAN_GOLD, GetOwningPlayer(GetConstructedStructure())))
     endif
     return false
 endfunction

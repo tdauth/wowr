@@ -46,7 +46,7 @@ function GetRandomLordaeronRainWeatherEffect takes nothing returns integer
     set e[counter] = LORDAERON_RAIN_LIGHT
     set counter = counter + 1
 
-    return e[GetRandomInt(0, counter)]
+    return e[GetRandomInt(0, counter - 1)]
 endfunction
 
 function GetRandomSnowWeatherEffect takes nothing returns integer
@@ -57,7 +57,7 @@ function GetRandomSnowWeatherEffect takes nothing returns integer
     set e[counter] = NORTHREND_SNOW_HEAVY
     set counter = counter + 1
 
-    return e[GetRandomInt(0, counter)]
+    return e[GetRandomInt(0, counter - 1)]
 endfunction
 
 function GetRandomOutlandWindWeatherEffect takes nothing returns integer
@@ -68,7 +68,7 @@ function GetRandomOutlandWindWeatherEffect takes nothing returns integer
     set e[counter] = OUTLAND_WIND_LIGHT
     set counter = counter + 1
 
-    return e[GetRandomInt(0, counter)]
+    return e[GetRandomInt(0, counter - 1)]
 endfunction
 
 function GetRandomSeaWeatherEffect takes nothing returns integer
@@ -81,7 +81,7 @@ function GetRandomSeaWeatherEffect takes nothing returns integer
     set e[counter] = WIND_HEAVY
     set counter = counter + 1
 
-    return e[GetRandomInt(0, counter)]
+    return e[GetRandomInt(0, counter - 1)]
 endfunction
 
 function GetRandomDungeonWhiteFogEffect takes nothing returns integer
@@ -92,7 +92,7 @@ function GetRandomDungeonWhiteFogEffect takes nothing returns integer
     set e[counter] = DUNGEON_WHITE_FOG_LIGHT
     set counter = counter + 1
 
-    return e[GetRandomInt(0, counter)]
+    return e[GetRandomInt(0, counter - 1)]
 endfunction
 
 endlibrary

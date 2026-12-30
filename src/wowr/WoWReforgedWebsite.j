@@ -1228,6 +1228,7 @@ private function GenerateBosses takes nothing returns nothing
     local integer i = 0
     local integer max = 0
     local integer index = 0
+    local unit boss = null
 
     call FileStart()
     call FileWriteLine("<!-- Bosses generated with chat command \"-website\". -->")
@@ -1236,12 +1237,18 @@ private function GenerateBosses takes nothing returns nothing
     set max = BlzGroupGetSize(udg_Bosses)
     loop
         exitwhen (i >= max)
-        if (BlzGroupUnitAt(udg_Bosses, i) != null) then
-            call GenerateBoss(BlzGroupUnitAt(udg_Bosses, i), index)
-            set index = index + 1
+        set boss = BlzGroupUnitAt(udg_Bosses, i)
+        if (boss != null) then
+            if (IsUnitType(boss, UNIT_TYPE_HERO)) then
+                call GenerateBoss(boss, index)
+                set index = index + 1
+            else
+                call BJDebugMsg("Boss " + GetUnitName(boss) + " is no hero.")
+            endif
         else
             call BJDebugMsg("Boss " + I2S(i) + " is null.")
         endif
+        set boss = null
         set i = i + 1
     endloop
 
@@ -1249,12 +1256,18 @@ private function GenerateBosses takes nothing returns nothing
     set max = BlzGroupGetSize(udg_BossesQuests)
     loop
         exitwhen (i >= max)
-        if (BlzGroupUnitAt(udg_BossesQuests, i) != null) then
-            call GenerateBoss(BlzGroupUnitAt(udg_BossesQuests, i), index)
-            set index = index + 1
+        set boss = BlzGroupUnitAt(udg_BossesQuests, i)
+        if (boss != null) then
+            if (IsUnitType(boss, UNIT_TYPE_HERO)) then
+                call GenerateBoss(boss, index)
+                set index = index + 1
+            else
+                call BJDebugMsg("Boss " + GetUnitName(boss) + " is no hero.")
+            endif
         else
             call BJDebugMsg("Quest boss " + I2S(i) + " is null.")
         endif
+        set boss = null
         set i = i + 1
     endloop
 

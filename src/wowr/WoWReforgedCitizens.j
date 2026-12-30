@@ -14,10 +14,10 @@ private function TriggerConditionCast takes nothing returns boolean
         call UnitRemoveAbility(GetTriggerUnit(), ABILITY_ID_DISABLE_WANDERING)
         call UnitAddAbility(GetTriggerUnit(), ABILITY_ID_DISABLE_WANDERING)
         call ResetUnitAnimation(GetTriggerUnit())
-    elseif (GetSpellAbilityId() == ABILITY_ID_DISABLE_WANDERING) then
-        call UnitRemoveAbility(GetTriggerUnit(), ABILITY_ID_WANDERING)
-        call UnitRemoveAbility(GetTriggerUnit(), ABILITY_ID_DISABLE_WANDERING)
-        call UnitAddAbility(GetTriggerUnit(), ABILITY_ID_ENABLE_WANDERING)
+    elseif (GetSpellAbilityId() == ABILITY_ID_ENABLE_WANDERING) then
+        call UnitAddAbility(GetTriggerUnit(), ABILITY_ID_WANDERING)
+        call UnitRemoveAbility(GetTriggerUnit(), ABILITY_ID_ENABLE_WANDERING)
+        call UnitAddAbility(GetTriggerUnit(), ABILITY_ID_DISABLE_WANDERING)
         call ResetUnitAnimation(GetTriggerUnit())
     endif
     return false

@@ -57,7 +57,7 @@ private function WallDetectNeighbours takes player owner, real x, real y, intege
 		set pos_x = pos_x - dist
 	endif
 
-	call GroupEnumUnitsInRange(g, pos_x, pos_x, sub_dist, null)
+	call GroupEnumUnitsInRange(g, pos_x, pos_y, sub_dist, null)
 
 	loop
 		set fog = FirstOfGroup(g)

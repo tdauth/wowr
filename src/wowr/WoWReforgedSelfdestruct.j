@@ -29,7 +29,7 @@ function SelfdestructUnit takes player whichPlayer, unit whichUnit returns boole
     return false
 endfunction
 
-private function TriggerConditionSpellCast takes nothing returns boolean
+private function TriggerActionSpellCast takes nothing returns nothing
     local unit triggerUnit = GetTriggerUnit()
     if (GetSpellAbilityId() == 'A09M') then // Selfdestruct
         if (not SelfdestructUnit(GetOwningPlayer(GetTriggerUnit()), triggerUnit)) then
@@ -52,12 +52,11 @@ private function TriggerConditionSpellCast takes nothing returns boolean
         endif
     endif
     set triggerUnit = null
-    return false
 endfunction
 
 private function Init takes nothing returns nothing
     call TriggerRegisterAnyUnitEventBJ(spellCastTrigger, EVENT_PLAYER_UNIT_SPELL_CAST)
-    call TriggerAddCondition(spellCastTrigger, Condition(function TriggerConditionSpellCast))
+    call TriggerAddAction(spellCastTrigger, function TriggerActionSpellCast)
 endfunction
 
 endlibrary

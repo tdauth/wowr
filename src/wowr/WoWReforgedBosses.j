@@ -101,7 +101,7 @@ function GetLegendaryItemByBuilding takes unit b returns integer
     local integer i = 0
     local integer max = GetLegendaryItemsMax()
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         if (GetLegendaryItemBuilding(i) == b) then
             return i
         endif
@@ -114,7 +114,7 @@ function GetLegendaryItemByBoss takes unit boss returns integer
     local integer i = 0
     local integer max = GetLegendaryItemsMax()
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         if (GetLegendaryItemBoss(i) == boss) then
             return i
         endif
@@ -127,7 +127,7 @@ function GetLegendaryItemByItemTypeId takes integer itemTypeId returns integer
     local integer i = 0
     local integer max = GetLegendaryItemsMax()
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         if (GetLegendaryItemTypeId(i) == itemTypeId) then
             return i
         endif

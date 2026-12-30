@@ -12,9 +12,9 @@ globals
     constant integer TERRAIN_TYPE_DUNGEON = 8
     constant integer TERRAIN_TYPE_UNDERGROUND = 9
     constant integer TERRAIN_TYPE_LORDAERON_FALL = 10
-    
+
     constant integer MAX_ZONE_RECTS = 20
-    
+
     constant integer ZONE_TYPE_ZONE = 0
     constant integer ZONE_TYPE_WORLD = 1
     constant integer ZONE_TYPE_CONTINENT = 2
@@ -35,10 +35,10 @@ struct Zone extends AbstractZone
     playercolor color
     integer treeTypeId = 0
     boolean array discovered[28]
-    
+
     // seasons
     integer terrainType = TERRAIN_TYPE_NONE
-    
+
     static method create takes nothing returns thistype
         local thistype this = thistype.allocate()
         set this.r = CreateRegion() // never in a globals block!
@@ -49,9 +49,9 @@ endstruct
 globals
     private AbstractZone array zones
     private integer zonesCounter = 0
-    
+
     private trigger enterTrigger = CreateTrigger()
-    
+
     private AbstractZone currentWorld = 0
     private AbstractZone currentContinent = 0
     private Zone currentZone = 0
@@ -82,18 +82,18 @@ function AddZone takes string name, rect whichRect, string icon, playercolor col
     set z.treeTypeId = treeTypeId
     set z.terrainType = terrainType
     set z.zoneType = ZONE_TYPE_ZONE
-    
+
     if (currentContinent != 0) then
         set z.parent = currentContinent
     elseif (currentWorld != 0) then
         set z.parent = currentWorld
     endif
-    
+
     set zones[zonesCounter] = z
     set zonesCounter = zonesCounter + 1
-    
+
     set currentZone = z
-    
+
     return z
 endfunction
 
@@ -101,14 +101,15 @@ function AddZoneWorld takes string name, string icon, string id returns Abstract
     local AbstractZone z = AbstractZone.create()
     set z.name = name
     set z.icon = icon
+    set z.id = id
     set z.zoneType = ZONE_TYPE_WORLD
     set z.parent = 0
-    
+
     set zones[zonesCounter] = z
     set zonesCounter = zonesCounter + 1
-    
+
     set currentWorld = z
-    
+
     return z
 endfunction
 
@@ -116,17 +117,18 @@ function AddZoneContinent takes string name, string icon, string id returns Abst
     local AbstractZone z = AbstractZone.create()
     set z.name = name
     set z.icon = icon
+    set z.id = id
     set z.zoneType = ZONE_TYPE_CONTINENT
-    
+
     set currentContinent = z
-    
+
     if (currentWorld != 0) then
         set z.parent = currentWorld
     endif
-    
+
     set zones[zonesCounter] = z
     set zonesCounter = zonesCounter + 1
-    
+
     return z
 endfunction
 
@@ -245,28 +247,12 @@ function GetZoneEnteringMessage takes AbstractZone z returns string
     return Format(GetLocalizedString("ZONE_ENTER")).s(z.name).result()
 endfunction
 
-function GetZoneIndexByCoordinates takes real x, real y returns integer
-    local integer i = 0
-    local integer max = GetZonesMax()
-    local integer result = -1
-    local AbstractZone z = 0
-    loop
-        exitwhen (i == max)
-        set z = GetZone(i)
-        if (z.zoneType == ZONE_TYPE_ZONE and IsPointInRegion(Zone(z).r, x, y)) then
-            set result = i
-        endif
-        set i = i + 1
-    endloop
-    return result
-endfunction
-
 function GetZoneByCoordinates takes real x, real y returns Zone
     local integer i = 0
     local integer max = GetZonesMax()
     local AbstractZone z = 0
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         set z = GetZone(i)
         if (z.zoneType == ZONE_TYPE_ZONE and IsPointInRegion(Zone(z).r, x, y)) then
             return Zone(z)
@@ -274,19 +260,6 @@ function GetZoneByCoordinates takes real x, real y returns Zone
         set i = i + 1
     endloop
     return 0
-endfunction
-
-function GetZoneRectByCoordinates takes Zone z, real x, real y returns integer
-    local integer i = 0
-    local integer max = GetZoneRectsCounter(z)
-    loop
-        exitwhen (i == max)
-        if (RectContainsCoords(GetZoneRect(z, i), x, y)) then
-            return i
-        endif
-        set i = i + 1
-    endloop
-    return -1
 endfunction
 
 function GetZoneNameByCoordinates takes real x, real y returns string
@@ -298,7 +271,7 @@ function GetZoneNameByCoordinates takes real x, real y returns string
 endfunction
 
 function GetPlayerShowZoneHints takes player whichPlayer returns boolean
-    return udg_PlayerShowZonesHints[GetConvertedPlayerId(whichPlayer)] 
+    return udg_PlayerShowZonesHints[GetConvertedPlayerId(whichPlayer)]
 endfunction
 
 function SetPlayerShowZoneHints takes player whichPlayer, boolean show returns nothing
@@ -320,7 +293,7 @@ function GetZoneFullHint takes AbstractZone zone returns string
     elseif (zone.parent != 0) then
         return Format(GetLocalizedString("ZONE_NAME_2")).s(zone.name).s(zone.parent.name).result()
     endif
-    
+
     return Format(GetLocalizedString("ZONE_NAME")).s(zone.name).result()
 endfunction
 
