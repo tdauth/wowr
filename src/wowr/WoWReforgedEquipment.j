@@ -75,12 +75,13 @@ function SetEquipmentTypeAnimation takes integer index, integer animation return
 endfunction
 
 private function AddEquipmentItemType takes integer itemTypeId, string categoryName, integer category, integer animation returns integer
-    set equipmentItemTypeId[equipmentTypesCounter] = itemTypeId
-    set equipmentItemTypeCategoryName[equipmentTypesCounter]= categoryName
-    set equipmentItemTypeCategory[equipmentTypesCounter] = category
-    set equipmentItemTypeAnimation[equipmentTypesCounter] = animation
-    set equipmentTypesCounter = equipmentTypesCounter + 1
-    return equipmentTypesCounter
+    local integer index = equipmentTypesCounter
+    set equipmentItemTypeId[index] = itemTypeId
+    set equipmentItemTypeCategoryName[index] = categoryName
+    set equipmentItemTypeCategory[index] = category
+    set equipmentItemTypeAnimation[index] = animation
+    set equipmentTypesCounter = index + 1
+    return index
 endfunction
 
 private function EquipmentCategoryTwoHanded takes nothing returns nothing
