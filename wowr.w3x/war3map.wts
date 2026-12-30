@@ -2087,6 +2087,12 @@ STRING 348
 A tent for important researches. Contains upgrades Storm Protection, Temple of Demigod Blue Prints, Evolution, and Cheap Evolution. Allows to increase AI and boss hero levels.
 }
 
+STRING 349
+// Units: h02M (Dummy), EditorSuffix (Name - Editor Suffix)
+{
+(Paged Buttons)
+}
+
 STRING 350
 // Units: n090 (Mercenary Camp Dragon Isles), Name (Name)
 {
@@ -2205,6 +2211,12 @@ STRING 369
 // Units: h0IA (Dragon's Reach), EditorSuffix (Name - Editor Suffix)
 {
 (Vrykul)
+}
+
+STRING 370
+// Destructibles: B00H (Dummy), Name (Name)
+{
+Dummy
 }
 
 STRING 371
@@ -101718,7 +101730,7 @@ Reflection
 }
 
 STRING 48172
-// Destructibles: B00H (Dummy), Name (Name)
+// Units: h02M (Dummy), Name (Name)
 {
 Dummy
 }
