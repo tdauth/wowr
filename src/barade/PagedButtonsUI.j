@@ -900,7 +900,7 @@ private function TriggerConditionChangePage takes nothing returns boolean
     local unit shop = GetTriggerShop()
     local integer i = 0
     loop
-        exitwhen (i == bj_MAX_PLAYERS)
+        exitwhen (i >= bj_MAX_PLAYERS)
         if (shop == UIShop[i]) then
             call UpdateItemsForUI(Player(i))
         endif
@@ -913,7 +913,7 @@ endfunction
 private function HidePagedButtonsShopForAllPlayers takes unit shop returns nothing
     local integer i = 0
     loop
-        exitwhen (i == bj_MAX_PLAYERS)
+        exitwhen (i >= bj_MAX_PLAYERS)
         if (shop == UIShop[i]) then
             call HidePagedButtonsUIForPlayer(Player(i))
         endif
@@ -981,7 +981,7 @@ private function Init takes nothing returns nothing
     local player slotPlayer = null
     local integer i = 0
     loop
-        exitwhen (i == MAX_SLOTS)
+        exitwhen (i >= MAX_SLOTS)
         set SlotClickTrigger[i] = null
         set SlotTooltipOnTrigger[i] = null
         set SlotTooltipOffTrigger[i] = null
@@ -989,7 +989,7 @@ private function Init takes nothing returns nothing
     endloop
     set i = 0
     loop
-        exitwhen (i == bj_MAX_PLAYERS)
+        exitwhen (i >= bj_MAX_PLAYERS)
         set slotPlayer = Player(i)
         if (GetPlayerSlotState(slotPlayer) == PLAYER_SLOT_STATE_PLAYING and GetPlayerController(slotPlayer) == MAP_CONTROL_USER) then
             set enabledForPlayer[i] = ENABLED_BY_DEFAULT
