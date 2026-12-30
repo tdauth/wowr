@@ -254,6 +254,12 @@ private function Init takes nothing returns nothing
     call AddChange("Add JASS functions StringTrim, StringTrimLeft and StringTrimRight.")
     call AddChange("Add music chat commands and info quest.")
     call AddChange("Merge Event House into Research Tent and replace it with Armory for male citizens.")
+    call AddChange("Fix mana costs of ability Summon Golem.")
+    call AddChange("Fix scaling of unit Divine Golem.")
+    call AddChange("Change hotkey of ability Slam of class Geomancer.")
+    call AddChange("Change hotkey of ability Summon Wall of class Geomancer.")
+    call AddChange("Add JASS function GetUnitsSelected to library SelectionUnitls.")
+    call AddChange("Order fake command button abilities for all selected units of a player at once.")
 
 static if (MAP_DEBUG_MODE_ENABLED) then
     call AddVersion("4.6")

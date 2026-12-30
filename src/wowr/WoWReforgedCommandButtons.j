@@ -10,6 +10,13 @@ globals
     constant integer ABILITY_HERO_SKILLS = 'A1X9'
     constant integer ABILITY_ROTATE = 'A0XW'
 
+    private constant integer KEY_ABILITY_ID = 0
+    private constant integer KEY_CASTER = 1
+    private constant integer KEY_X = 2
+    private constant integer KEY_Y = 3
+    private constant integer KEY_TARGET = 4
+    private constant integer KEY_TARGET_DESTRUCTABLE = 5
+
     private hashtable h = InitHashtable()
     private trigger channelTrigger = CreateTrigger()
     private trigger enterTrigger = CreateTrigger()
@@ -57,54 +64,121 @@ private function ReaddCommandButtons takes unit whichUnit returns nothing
     call AddCommandButtonsForced(whichUnit)
 endfunction
 
+private function GetSelectedControlledUnits takes unit caster returns group
+    local player owner = GetOwningPlayer(caster)
+    local group g = GetUnitsSelectedAll(GetOwningPlayer(caster))
+    local unit u = null
+    local integer i = 0
+    local integer max = BlzGroupGetSize(g)
+    loop
+        exitwhen (i >= max)
+        set u = BlzGroupUnitAt(g, i)
+        if (GetOwningPlayer(u) != owner and not GetPlayerAlliance(GetOwningPlayer(u), owner, ALLIANCE_SHARED_CONTROL)) then
+            call GroupRemoveUnit(g, u)
+            set max = BlzGroupGetSize(g)
+        else
+            set i = i + 1
+        endif
+        set u = null
+    endloop
+    if (not IsUnitInGroup(caster, g)) then
+        call GroupAddUnit(g, caster)
+    endif
+    set owner = null
+    return g
+endfunction
+
+private function OrderImmediate takes unit caster, string order returns nothing
+    local group g = GetSelectedControlledUnits(caster)
+    local integer i = 0
+    local integer max = BlzGroupGetSize(g)
+    loop
+        exitwhen (i >= max)
+        call IssueImmediateOrder(BlzGroupUnitAt(g, i), order)
+        set i = i + 1
+    endloop
+    call DestroyGroup(g)
+    set g = null
+endfunction
+
+private function OrderTarget takes unit caster, string order, widget targetWidget returns nothing
+    local group g = GetSelectedControlledUnits(caster)
+    local integer i = 0
+    local integer max = BlzGroupGetSize(g)
+    loop
+        exitwhen (i >= max)
+        call IssueTargetOrder(BlzGroupUnitAt(g, i), order, targetWidget)
+        set i = i + 1
+    endloop
+    call DestroyGroup(g)
+    set g = null
+endfunction
+
+private function OrderPoint takes unit caster, string order, real x, real y returns nothing
+    local group g = GetSelectedControlledUnits(caster)
+    local integer i = 0
+    local integer max = BlzGroupGetSize(g)
+    loop
+        exitwhen (i >= max)
+        call IssuePointOrder(BlzGroupUnitAt(g, i), order, x, y)
+        set i = i + 1
+    endloop
+    call DestroyGroup(g)
+    set g = null
+endfunction
+
 private function TimerFunctionAbility takes nothing returns nothing
     local timer t = GetExpiredTimer()
     local integer handleId = GetHandleId(t)
-    local integer abilityId = LoadInteger(h, handleId, 0)
-    local unit caster = LoadUnitHandle(h, handleId, 1)
-    local real x = LoadReal(h, handleId, 2)
-    local real y = LoadReal(h, handleId, 3)
-    local unit target = LoadUnitHandle(h, handleId, 4)
-    local destructable targetDestructable = LoadDestructableHandle(h, handleId, 5)
+    local integer abilityId = LoadInteger(h, handleId, KEY_ABILITY_ID)
+    local unit caster = LoadUnitHandle(h, handleId, KEY_CASTER)
+    local real x = LoadReal(h, handleId, KEY_X)
+    local real y = LoadReal(h, handleId, KEY_Y)
+    local unit target = LoadUnitHandle(h, handleId, KEY_TARGET)
+    local destructable targetDestructable = LoadDestructableHandle(h, handleId, KEY_TARGET_DESTRUCTABLE)
 
     if (abilityId == ABILITY_ATTACK) then
         call IssueImmediateOrder(caster, "stop")
         call ResetUnitAnimation(caster)
         if (target != null) then
-            call IssueTargetOrder(caster, "attack", target)
+            call OrderTarget(caster, "attack", target)
         else
             if (targetDestructable != null) then
-                call IssueTargetOrder(caster, "attack", targetDestructable)
+                call OrderTarget(caster, "attack", targetDestructable)
             else
-                call IssuePointOrder(caster, "attack", x, y)
+                call OrderPoint(caster, "attack", x, y)
             endif
         endif
     elseif (abilityId == ABILITY_PATROL) then
         call IssueImmediateOrder(caster, "stop")
         call ResetUnitAnimation(caster)
         if (target != null) then
-            call IssueTargetOrder(caster, "smart", target)
+            call OrderTarget(caster, "smart", target)
         else
             if (targetDestructable != null) then
-                call IssueTargetOrder(caster, "smart", targetDestructable)
+                call OrderTarget(caster, "smart", targetDestructable)
             else
-                call IssuePointOrder(caster, "patrol", x, y)
+                call OrderPoint(caster, "patrol", x, y)
             endif
         endif
     elseif (abilityId == ABILITY_MOVE) then
         call IssueImmediateOrder(caster, "stop")
         call ResetUnitAnimation(caster)
         if (target != null) then
-            call IssueTargetOrder(caster, "move", target)
+            call OrderTarget(caster, "move", target)
         else
             if (targetDestructable != null) then
-                call IssueTargetOrder(caster, "smart", targetDestructable)
+                call OrderTarget(caster, "smart", targetDestructable)
             else
-                call IssuePointOrder(caster, "move", x, y)
+                call OrderPoint(caster, "move", x, y)
             endif
         endif
-    elseif (abilityId == ABILITY_STOP or abilityId == ABILITY_HOLD_POSITION) then
+    elseif (abilityId == ABILITY_STOP) then
         call ResetUnitAnimation(caster)
+        call OrderImmediate(caster, "stop")
+    elseif (abilityId == ABILITY_HOLD_POSITION) then
+        call ResetUnitAnimation(caster)
+        call OrderImmediate(caster, "holdposition")
     endif
 
     set caster = null
@@ -114,6 +188,7 @@ private function TimerFunctionAbility takes nothing returns nothing
     call FlushChildHashtable(h, handleId)
     call PauseTimer(t)
     call DestroyTimer(t)
+    set t = null
 endfunction
 
 private function TriggerConditionChannel takes nothing returns boolean
@@ -123,18 +198,19 @@ private function TriggerConditionChannel takes nothing returns boolean
     if (abilityId == ABILITY_ATTACK or abilityId == ABILITY_PATROL or abilityId == ABILITY_MOVE or abilityId == ABILITY_STOP or abilityId == ABILITY_HOLD_POSITION) then
         set t = CreateTimer()
         set handleId = GetHandleId(t)
-        call SaveInteger(h, handleId, 0, abilityId)
-        call SaveUnitHandle(h, handleId, 1, GetTriggerUnit())
-        call SaveReal(h, handleId, 2, GetSpellTargetX())
-        call SaveReal(h, handleId, 3, GetSpellTargetY())
-        call SaveUnitHandle(h, handleId, 4, GetSpellTargetUnit())
-        call SaveDestructableHandle(h, handleId, 4, GetSpellTargetDestructable())
+        call SaveInteger(h, handleId, KEY_ABILITY_ID, abilityId)
+        call SaveUnitHandle(h, handleId, KEY_CASTER, GetTriggerUnit())
+        call SaveReal(h, handleId, KEY_X, GetSpellTargetX())
+        call SaveReal(h, handleId, KEY_Y, GetSpellTargetY())
+        call SaveUnitHandle(h, handleId, KEY_TARGET, GetSpellTargetUnit())
+        call SaveDestructableHandle(h, handleId, KEY_TARGET_DESTRUCTABLE, GetSpellTargetDestructable())
         call TimerStart(t, 0.0, false, function TimerFunctionAbility)
         if (abilityId == ABILITY_STOP) then
             call IssueImmediateOrder(GetTriggerUnit(), "stop")
         elseif (abilityId == ABILITY_HOLD_POSITION) then
             call IssueImmediateOrder(GetTriggerUnit(), "holdposition")
         endif
+        set t = null
     elseif (abilityId == ABILITY_HERO_SKILLS) then
         if (IsUnitType(GetTriggerUnit(), UNIT_TYPE_HERO)) then
             call ResetUnitAnimation( GetTriggerUnit() )

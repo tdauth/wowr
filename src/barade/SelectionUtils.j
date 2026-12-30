@@ -35,4 +35,11 @@ function GetUnitsSelectedAllSafe takes player whichPlayer returns group
     return g
 endfunction
 
+function GetUnitsSelected takes player whichPlayer, boolexpr f returns group
+    local group g = CreateGroup()
+    call SyncSelections()
+    call GroupEnumUnitsSelected(g, whichPlayer, f)
+    return g
+endfunction
+
 endlibrary

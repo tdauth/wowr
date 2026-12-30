@@ -1,4 +1,4 @@
-library WoWReforgedAttributes initializer Init requires NewBonus, PagedButtons, HeroUtils, Attributes, UnitGroupUtils, OnStartGame, WoWReforgedUtils, WoWReforgedSkillMenu, WoWReforgedHeroTransformation
+library WoWReforgedAttributes initializer Init requires NewBonus, PagedButtons, HeroUtils, Attributes, UnitGroupUtils, SelectionUtils, OnStartGame, WoWReforgedUtils, WoWReforgedSkillMenu, WoWReforgedHeroTransformation
 
 globals
     integer ATTRIBUTE_ATTRIBUTE_POINTS = 0
@@ -96,11 +96,8 @@ private function IsPlayerHero takes nothing returns boolean
 endfunction
 
 private function GetUnitSelectedCustomizableAttributeHeroes takes player whichPlayer returns group
-    local group g = CreateGroup()
-    call SyncSelections()
     set filterPlayer = whichPlayer
-    call GroupEnumUnitsSelected(g, whichPlayer, Filter(function IsPlayerHero))
-    return g
+    return GetUnitsSelected(whichPlayer, Filter(function IsPlayerHero))
 endfunction
 
 function SkillAttribute takes player whichPlayer, integer a, real v returns nothing

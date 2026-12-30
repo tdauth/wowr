@@ -1,4 +1,4 @@
-library WoWReforgedChatCommands initializer Init requires Ascii, SimError, HostUtils, StringUtils, StringFormat, SafeString, ForceUtils, PlayerColorUtils, WoWReforgedUtils, WoWReforgedMapData, WoWReforgedMapQuests, optional QueueUI, WoWReforgedPlayerInfos, WoWReforgedStats, WoWReforgedSaveCodeObjects, WoWReforgedHeroes, WoWReforgedBosses, WoWReforgedQuests, WoWReforgedProfessions, optional WoWReforgedUiActionsBar, WoWReforgedStats, WoWReforgedAttributes, WoWReforgedAccount, WoWReforgedComputerStartLocations, WoWReforgedSaveCodesAll, WoWReforgedZones, WoWReforgedCinematic, WoWReforgedTownHalls, WoWReforgedRaces, WoWReforgedBackpacks, WoWReforgedUiBackpack, WoWReforgedPlayerSelection, WoWReforgedVIPs, WoWReforgedProfessionInscriptor, WoWReforgedProfessionHunter, WoWReforgedProfessionEnchanter, WoWReforgedPlayers, WoWReforgedSelfdestruct, WoWReforgedMapCinematics, WoWReforgedMusic, optional OrdersWatcher, OnStartGame
+library WoWReforgedChatCommands initializer Init requires Ascii, SimError, HostUtils, StringUtils, StringFormat, SafeString, ForceUtils, PlayerColorUtils, SelectionUtils, WoWReforgedUtils, WoWReforgedMapData, WoWReforgedMapQuests, optional QueueUI, WoWReforgedPlayerInfos, WoWReforgedStats, WoWReforgedSaveCodeObjects, WoWReforgedHeroes, WoWReforgedBosses, WoWReforgedQuests, WoWReforgedProfessions, optional WoWReforgedUiActionsBar, WoWReforgedStats, WoWReforgedAttributes, WoWReforgedAccount, WoWReforgedComputerStartLocations, WoWReforgedSaveCodesAll, WoWReforgedZones, WoWReforgedCinematic, WoWReforgedTownHalls, WoWReforgedRaces, WoWReforgedBackpacks, WoWReforgedUiBackpack, WoWReforgedPlayerSelection, WoWReforgedVIPs, WoWReforgedProfessionInscriptor, WoWReforgedProfessionHunter, WoWReforgedProfessionEnchanter, WoWReforgedPlayers, WoWReforgedSelfdestruct, WoWReforgedMapCinematics, WoWReforgedMusic, optional OrdersWatcher, OnStartGame
 
 /*
  * Chat commands and cheats.
@@ -845,10 +845,9 @@ private function EnumAutoSkill takes nothing returns nothing
 endfunction
 
 private function Auto takes nothing returns nothing
-    local group g = CreateGroup()
-     call SyncSelections() // delays, issues in trigger conditions and multiplayer games
+    local group g = null
     set filterPlayer = GetTriggerPlayer()
-    call GroupEnumUnitsSelected(g, GetTriggerPlayer(), filterIsValidAutoSkillTarget)
+    set g = GetUnitsSelected(GetTriggerPlayer(), filterIsValidAutoSkillTarget) // delays, issues in trigger conditions and multiplayer games
     call ForGroup(g, function EnumAutoSkill)
     call DisplayTextToPlayer(GetTriggerPlayer(), 0.0, 0.0, GetLocalizedString("AUTO_SKILL_SELECTED"))
     call GroupClear(g)
