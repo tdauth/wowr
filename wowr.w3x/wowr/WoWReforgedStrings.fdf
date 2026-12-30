@@ -1226,7 +1226,7 @@ StringList {
     HERO_JOURNEY_75_1                  "Void Lord can be chosen as hero who can learn different spells.",
     HERO_JOURNEY_75_2                  "Advanced chat commands from '-helpvisual' can be used.",
     HERO_JOURNEY_75_3                  "(all three heroes) All races, professions and chat command '-maxbosslevels' are available.",
-    HERO_JOURNEY_VIP                   "Donating/Reporting bugs: VIP.",
+    HERO_JOURNEY_VIP                   "Donations and bug reports: VIP.",
     // Trainers
     ATTRIBUTES                         "Attributes",
     MOVEMENT_TYPES                     "Movement Types",
