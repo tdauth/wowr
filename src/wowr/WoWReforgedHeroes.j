@@ -228,7 +228,7 @@ private function Init takes nothing returns nothing
     // High Elf
     call AddHero(RANGER, CLASS_HUNTER, WOWR_RACE_HIGH_ELF, DRAGONHAWK_MOUNT, false, GetLocalizedString("HIGH_ELF"), "")
     call AddHero(SORCERESS_HERO, CLASS_ARCANIST, WOWR_RACE_HIGH_ELF, DRAGONHAWK_MOUNT, false, GetLocalizedString("HIGH_ELF"), "")
-    call AddHero(PRIEST_HERO, CLASS_PALADIN, WOWR_RACE_HIGH_ELF, DRAGONHAWK_MOUNT, false, GetLocalizedString("HIGH_ELF"), "")
+    call AddHero(PRIEST_HERO, CLASS_PRIEST, WOWR_RACE_HIGH_ELF, DRAGONHAWK_MOUNT, false, GetLocalizedString("HIGH_ELF"), "")
     call AddHero(SYLVANAS_WINDRUNNER, CLASS_HUNTER, WOWR_RACE_HIGH_ELF, DRAGONHAWK_MOUNT, true, GetLocalizedString("HIGH_ELF"), "")
     call SetIsCampaign(SYLVANAS_WINDRUNNER, true)
     call AddHero(THALORIEN_DAWNSEEKER, CLASS_WARRIOR, WOWR_RACE_HIGH_ELF, DRAGONHAWK_MOUNT, true, GetLocalizedString("HIGH_ELF"), "")
