@@ -424,7 +424,7 @@ private function ExecuteObjectAvailableCallbacks takes unit shop, integer object
     endloop
 endfunction
 
-public struct Type[10000]
+public struct Type[100000]
     boolean shown = false
     boolean enabled = true
     integer whichType
@@ -561,17 +561,17 @@ public struct SlotType extends Type
 
 endstruct
 
-public struct Page[5000]
+public struct Page[100000]
     string name
 endstruct
 
-public struct Shop[5000]
+public struct Shop[100000]
     integer slotsPerPage = SLOTS_PER_PAGE
     integer currentPage = 0
     string name
-    Type array buttons[500]
+    Type array buttons[1000]
     integer buttonsCount = 0
-    Page array pages[100]
+    Page array pages[500]
     integer maxPages = 0
 
     public method removeButton takes integer index returns nothing
