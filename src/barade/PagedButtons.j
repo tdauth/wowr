@@ -424,7 +424,7 @@ private function ExecuteObjectAvailableCallbacks takes unit shop, integer object
     endloop
 endfunction
 
-public struct Type[100000]
+public struct Type[10000]
     boolean shown = false
     boolean enabled = true
     integer whichType
@@ -561,18 +561,17 @@ public struct SlotType extends Type
 
 endstruct
 
-public struct Page[100000]
+public struct Page[5000]
     string name
 endstruct
 
-public struct Shop[100000]
+public struct Shop[5000]
     integer slotsPerPage = SLOTS_PER_PAGE
     integer currentPage = 0
     string name
-    integer whichType
-    Type array buttons[1000]
+    Type array buttons[500]
     integer buttonsCount = 0
-    Page array pages[500]
+    Page array pages[100]
     integer maxPages = 0
 
     public method removeButton takes integer index returns nothing
@@ -1183,7 +1182,7 @@ function NextPagedButtonsPage takes unit shop, string name returns integer
     if (s != 0) then
         // find the next page
         loop
-            exitwhen (nextPage > s.maxPages or s.pages[nextPage] == 0 or StringLength(s.pages[nextPage].name) == 0)
+            exitwhen (nextPage >= s.maxPages or s.pages[nextPage] == 0 or StringLength(s.pages[nextPage].name) == 0)
             set nextPage = nextPage + 1
         endloop
         if (nextPage > 0) then
