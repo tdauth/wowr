@@ -92,11 +92,13 @@ private function OrderImmediate takes unit caster, string order returns nothing
     local group g = GetSelectedControlledUnits(caster)
     local integer i = 0
     local integer max = BlzGroupGetSize(g)
+    call BJDebugMsg("Immediate order for " + GetUnitName(caster) + " " + order + " with group size " + I2S(max))
     loop
         exitwhen (i >= max)
         call IssueImmediateOrder(BlzGroupUnitAt(g, i), order)
         set i = i + 1
     endloop
+    call GroupClear(g)
     call DestroyGroup(g)
     set g = null
 endfunction
@@ -105,11 +107,13 @@ private function OrderTarget takes unit caster, string order, widget targetWidge
     local group g = GetSelectedControlledUnits(caster)
     local integer i = 0
     local integer max = BlzGroupGetSize(g)
+    call BJDebugMsg("Target order for " + GetUnitName(caster) + " " + order + " " + GetUnitName(targetWidget) + " with group size " + I2S(max))
     loop
         exitwhen (i >= max)
         call IssueTargetOrder(BlzGroupUnitAt(g, i), order, targetWidget)
         set i = i + 1
     endloop
+    call GroupClear(g)
     call DestroyGroup(g)
     set g = null
 endfunction
@@ -118,11 +122,13 @@ private function OrderPoint takes unit caster, string order, real x, real y retu
     local group g = GetSelectedControlledUnits(caster)
     local integer i = 0
     local integer max = BlzGroupGetSize(g)
+    call BJDebugMsg("Point order for " + GetUnitName(caster) + " " + order + " (" + R2S(x) + "|" + R2S(y) + ") with group size " + I2S(max))
     loop
         exitwhen (i >= max)
         call IssuePointOrder(BlzGroupUnitAt(g, i), order, x, y)
         set i = i + 1
     endloop
+    call GroupClear(g)
     call DestroyGroup(g)
     set g = null
 endfunction
