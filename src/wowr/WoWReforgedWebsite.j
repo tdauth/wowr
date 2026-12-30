@@ -2350,7 +2350,7 @@ private function GenerateRaces takes nothing returns nothing
 
     call FileStart()
     call FileWriteLine("<!-- Races generated with chat command \"-website\". -->")
-    set i = 0
+    set i = 1 // udg_RaceNone is 0
     loop
         exitwhen (i >= max)
         call GenerateRace(i)
@@ -2362,9 +2362,9 @@ private function GenerateRaces takes nothing returns nothing
     // The line below creates the file at the specified location
     call FileSave("wowr-website/Races.txt")
 
-    set i = 0
+    set i = 1 // udg_RaceNone is 0
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         call FileStart()
         call FileWriteLine("<!-- Races generated with chat command \"-website\". -->")
         call GenerateRaceTechnologyTree(i)
@@ -2397,7 +2397,7 @@ private function GenerateProfessionEx takes integer p returns nothing
     set i = 0
     set max = PROFESSION_RANK_MAX
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         set j = 0
         set max2 = GetProfessionCraftedItemsCount(p, i)
         loop
@@ -2447,7 +2447,7 @@ private function GenerateClassEx takes integer i returns nothing
     call FileWriteLine("<td>")
     set j = 0
     loop
-        exitwhen (j == WoWReforgedSkillMenu_MAX_SLOTS)
+        exitwhen (j >= WoWReforgedSkillMenu_MAX_SLOTS)
         set skillMenuAbility = GetLearnableAbilityId(j, i)
         if (skillMenuAbility != 0) then
             //call IconToHtml(skillMenuAbility.abilityId)
@@ -2477,7 +2477,7 @@ private function GenerateClasses takes nothing returns nothing
     call FileStart()
     call FileWriteLine("<!-- Classes generated with chat command \"-website\". -->")
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         call GenerateClass(i)
         set i = i + 1
     endloop
@@ -2495,7 +2495,7 @@ private function GenerateClassesOverview takes nothing returns nothing
     call FileStart()
     call FileWriteLine("<!-- Classes generated with chat command \"-website\". -->")
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         call WriteItemPopoverWithIcon(GetHeroClassItemTypeId(i), "classes.html")
         set i = i + 1
     endloop
@@ -2514,7 +2514,7 @@ private function GenerateProfessions takes nothing returns nothing
     call FileWriteLine("<!-- Professions generated with chat command \"-website\". -->")
     set i = 0
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         call GenerateProfession(i)
         set i = i + 1
     endloop
@@ -2533,7 +2533,7 @@ private function GenerateProfessionsOverview takes nothing returns nothing
     call FileWriteLine("<!-- Professions generated with chat command \"-website\". -->")
     set i = 0
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         call WriteItemPopoverWithIcon(GetProfessionItemTypeId(i), "professions.html")
         set i = i + 1
     endloop
@@ -2559,7 +2559,7 @@ private function GeneratePlayers takes nothing returns nothing
     set i = 0
     set max = GetAccountsMax()
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         set a = GetAccount(i)
 
         set saveCode = "-"
@@ -2637,7 +2637,7 @@ private function GeneratePlayers takes nothing returns nothing
     set i = 0
     set max = GetVIPsMax()
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         set a = 0
 
         set saveCode = "-"
@@ -2799,7 +2799,7 @@ private function GenerateQuests takes nothing returns nothing
     call FileWriteLine("<!-- Quests generated with chat command \"-website\". -->")
     set i = 0
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         set tmpInteger = i
         call NewOpLimit(function GenerateQuest)
         set i = i + 1
@@ -2841,7 +2841,7 @@ private function GenerateInfoQuest takes integer i returns nothing
         set j = 0
         set max2 = QuestGetItemCount(GetInfoQuestHandle(i))
         loop
-            exitwhen (j == max2)
+            exitwhen (j >= max2)
             call FileWriteLine("<li>" + GetLocalizedStringSafe(QuestItemGetDescription(QuestGetItem(GetInfoQuestHandle(i), j))) + "</li>")
             set j = j + 1
         endloop
@@ -2869,7 +2869,7 @@ private function GenerateInfoQuests takes nothing returns nothing
     call FileWriteLine("<!-- Info quests generated with chat command \"-website\". -->")
     set i = 0
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         call GenerateInfoQuestOpLimit(i)
         set i = i + 1
     endloop
@@ -2983,7 +2983,7 @@ private function GenerateResearches takes nothing returns nothing
     call FileWriteLine("<!-- Researches generated with chat command \"-website\". -->")
     set i = 0
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         set r = GetResearch(i)
         if (r != 0) then
             call GenerateResearch(GetResearchId(r), GetResearchRace(r), i)
@@ -3066,11 +3066,11 @@ private function GenerateSpells takes nothing returns nothing
 
     set i = 0
     loop
-        exitwhen (i == WoWReforgedSkillMenu_MAX_SLOTS)
+        exitwhen (i >= WoWReforgedSkillMenu_MAX_SLOTS)
         set j = 0
         set max2 = GetLearnableAbilityIdsCount(i)
         loop
-            exitwhen (j == max2)
+            exitwhen (j >= max2)
             call GenerateSpell(GetLearnableAbilityId(i, j), i, counter)
             set counter = counter + 1
             set j = j + 1
@@ -3081,7 +3081,7 @@ private function GenerateSpells takes nothing returns nothing
     set i = 0
     set max2 = GetAbilitiesMax()
     loop
-        exitwhen (i == max2)
+        exitwhen (i >= max2)
         set abilityId = GetAbility(i)
         call FileWriteLine("<tr id=\"" + A2S(abilityId) + "\">")
         // icon
@@ -3154,7 +3154,7 @@ private function GenerateMountEx takes integer i returns nothing
     call FileWriteLine("<div class=\"spells\">")
     set j = 0
     loop
-        exitwhen (j == MAX_UNIT_ABILITIES)
+        exitwhen (j >= MAX_UNIT_ABILITIES)
         set abilityId = BlzGetAbilityId(BlzGetUnitAbilityByIndex(mount, j))
         if (abilityId != 0 and IsValidAbility(abilityId)) then
             call IconToHtmlEx(abilityId, "spells.html")
@@ -3228,7 +3228,7 @@ private function GenerateMounts takes nothing returns nothing
 
     set i = 0
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         set tmpInteger = i
         call NewOpLimit(function GenerateMount)
 
@@ -3249,7 +3249,7 @@ private function GenerateChatCommands takes nothing returns nothing
     call FileWriteLine("<!-- Chat Commands generated with chat command \"-website\". -->")
     call FileWriteLine("<ul>")
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         call FileWriteLine("<li>" + GetLocalizedStringSafe(QuestItemGetDescription(QuestGetItem(udg_QuestChatCommands, i))) + "</li>")
         set i = i + 1
     endloop
@@ -3269,7 +3269,7 @@ private function GenerateHeroJourney takes nothing returns nothing
     call FileWriteLine("<!-- Hero journey generated with chat command \"-website\". -->")
     call FileWriteLine("<ul>")
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         call FileWriteLine("<li>" + QuestItemGetDescription(QuestGetItem(udg_QuestHeroJourney, i)) + "</li>")
         set i = i + 1
     endloop
@@ -3289,7 +3289,7 @@ private function GenerateCredits takes nothing returns nothing
     call FileWriteLine("<!-- Credits generated with chat command \"-website\". -->")
     call FileWriteLine("<ul>")
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         call FileWriteLine("<li>" + QuestItemGetDescription(QuestGetItem(udg_QuestCredits, i)) + "</li>")
         set i = i + 1
     endloop
@@ -3353,7 +3353,7 @@ private function GenerateZones takes nothing returns nothing
     call FileStart()
     call FileWriteLine("<!-- Zones generated with chat command \"-website\". -->")
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         call GenerateZone(i)
         set i = i + 1
     endloop
@@ -3396,7 +3396,7 @@ private function GenerateRecipeEx takes integer i returns nothing
     set max2 = GetRecipeRequirementsCount(i)
 
     loop
-        exitwhen (j == max2)
+        exitwhen (j >= max2)
         call IconToHtmlEx(GetRecipeRequirementItemTypeId(i, j), "items.html")
         call FileWriteLine(" (" + I2S(GetRecipeRequirementCharges(i, j)) + ")")
         set j = j + 1
@@ -3423,7 +3423,7 @@ private function GenerateRecipes takes nothing returns nothing
     call FileStart()
     call FileWriteLine("<!-- Recipes generated with chat command \"-website\". -->")
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         if (not GetRecipeIsSpacer(i)) then
             call GenerateRecipe(i)
         endif
@@ -3445,7 +3445,7 @@ private function GenerateResources takes nothing returns nothing
     call FileWriteLine("<!-- Resources generated with chat command \"-website\". -->")
 
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         set r = GetResource(i)
         call FileWriteLine("<tr id=\"" + GetResourceName(r) + "\">")
 
@@ -3508,7 +3508,7 @@ private function GenerateSkins takes nothing returns nothing
     call FileWriteLine("<!-- Skins generated with chat command \"-website\". -->")
 
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         call FileWriteLine("<tr id=\"" + A2S(GetSkinItemTypeId(i)) + "\">")
 
         // icon
@@ -3528,7 +3528,7 @@ private function GenerateSkins takes nothing returns nothing
     set i = 0
     set max = GetHeroesMax()
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         call FileWriteLine("<tr id=\"" + A2S(GetHeroUnitType(i)) + "\">")
 
         // icon
