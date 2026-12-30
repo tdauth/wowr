@@ -115,7 +115,7 @@ private function Init takes nothing returns nothing
     call AddInfoQuestItem(GetLocalizedStringSafe("CC_PING_ALTARS"))
     call AddInfoQuestItem(GetLocalizedStringSafe("CC_PING_RES"))
 
-    call AddInfoQuest(GetLocalizedStringSafe("IQ_CHAT_COMMANDS_TITLE"), GetLocalizedStringSafe("IQ_CHAT_COMMANDS_DESCRIPTION"), "ReplaceableTextures\\CommandButtons\\BTNBrilliance.blp")
+    set udg_QuestChatCommands = AddInfoQuest(GetLocalizedStringSafe("IQ_CHAT_COMMANDS_TITLE"), GetLocalizedStringSafe("IQ_CHAT_COMMANDS_DESCRIPTION"), "ReplaceableTextures\\CommandButtons\\BTNBrilliance.blp")
     call AddInfoQuestItem(GetLocalizedStringSafe("CC_HELP"))
     call AddInfoQuestItem(GetLocalizedStringSafe("CC_HELP_DONATE"))
     call AddInfoQuestItem(GetLocalizedStringSafe("CC_HELP_PING"))
