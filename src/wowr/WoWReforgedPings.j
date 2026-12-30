@@ -109,7 +109,7 @@ function PingBosses takes player whichPlayer returns nothing
     local integer i = 0
     local integer max = BlzGroupGetSize(udg_Bosses)
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         call PingUnitForPlayer(BlzGroupUnitAt(udg_Bosses, i), whichPlayer)
         set i = i + 1
     endloop
@@ -134,7 +134,7 @@ function PingAltars takes player whichPlayer returns nothing
     local integer i = 0
     local integer max = BlzGroupGetSize(g)
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         call PingAltarForPlayer(BlzGroupUnitAt(g, i), whichPlayer)
         set i = i + 1
     endloop
@@ -176,7 +176,7 @@ function PingResurrectionStones takes player whichPlayer returns nothing
     local integer i = 0
     local integer max = BlzGroupGetSize(g)
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         call PingResurrectionStoneForPlayer(BlzGroupUnitAt(g, i), whichPlayer)
         set i = i + 1
     endloop
@@ -198,7 +198,7 @@ function PingNpcs takes player whichPlayer returns nothing
     local integer i = 0
     local integer max = BlzGroupGetSize(g)
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         call PingNpcForPlayer(BlzGroupUnitAt(g, i), whichPlayer)
         set i = i + 1
     endloop
@@ -209,7 +209,7 @@ function PingGoldMines takes player whichPlayer returns nothing
     local integer i = 0
     local integer max = BlzGroupGetSize(g)
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         call PingUnitForPlayer(BlzGroupUnitAt(g, i), whichPlayer)
         set i = i + 1
     endloop
