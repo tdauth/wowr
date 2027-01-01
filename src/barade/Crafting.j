@@ -257,18 +257,15 @@ function GetRecipeNotAvailableForPlayer takes integer recipe, integer playerId r
 endfunction
 
 function SetRecipeNotAvailableForPlayer takes integer recipe, integer playerId, boolean notAvailable returns nothing
-    local integer index = Index2D(recipe, playerId, bj_MAX_PLAYERS)
-    set recipesNotAvailableForPlayer[index] = notAvailable
+    set recipesNotAvailableForPlayer[Index2D(recipe, playerId, bj_MAX_PLAYERS)] = notAvailable
 endfunction
 
 function GetRecipeAvailableForPlayer takes integer recipe, integer playerId returns boolean
-    local integer index = Index2D(recipe, playerId, bj_MAX_PLAYERS)
-    return not recipesNotAvailableForPlayer[index]
+    return not recipesNotAvailableForPlayer[Index2D(recipe, playerId, bj_MAX_PLAYERS)]
 endfunction
 
 function SetRecipeAvailableForPlayer takes integer recipe, integer playerId, boolean available returns nothing
-    local integer index = Index2D(recipe, playerId, bj_MAX_PLAYERS)
-    set recipesNotAvailableForPlayer[index] = not available
+    set recipesNotAvailableForPlayer[Index2D(recipe, playerId, bj_MAX_PLAYERS)] = not available
 endfunction
 
 function GetLastCreatedRecipe takes nothing returns integer
@@ -284,18 +281,15 @@ function GetRecipeRequirementsCount takes integer recipe returns integer
 endfunction
 
 function GetRecipeRequirementItemTypeId takes integer recipe, integer requirement returns integer
-    local integer index = Index2D(recipe, requirement, MAX_REQUIREMENTS)
-    return recipesRequirementItemTypeIds[index]
+    return recipesRequirementItemTypeIds[Index2D(recipe, requirement, MAX_REQUIREMENTS)]
 endfunction
 
 function GetRecipeRequirementCharges takes integer recipe, integer requirement returns integer
-    local integer index = Index2D(recipe, requirement, MAX_REQUIREMENTS)
-    return recipesRequirementCharges[index]
+    return recipesRequirementCharges[Index2D(recipe, requirement, MAX_REQUIREMENTS)]
 endfunction
 
 function GetRecipeRequirementConsume takes integer recipe, integer requirement returns boolean
-    local integer index = Index2D(recipe, requirement, MAX_REQUIREMENTS)
-    return recipesRequirementConsume[index]
+    return recipesRequirementConsume[Index2D(recipe, requirement, MAX_REQUIREMENTS)]
 endfunction
 
 function GetRecipeMinRequirements takes integer recipe returns integer
@@ -365,7 +359,7 @@ private function ExecuteCraftingCallbacks takes integer recipe, unit craftingUni
     set triggerCraftingUnit = craftingUnit
     set triggerCraftedItem = craftedItem
     loop
-        exitwhen (i == craftingCallbackTriggersCounter)
+        exitwhen (i >= craftingCallbackTriggersCounter)
         if (IsTriggerEnabled(craftingCallbackTriggers[i])) then
             call ConditionalTriggerExecute(craftingCallbackTriggers[i])
         endif
@@ -379,7 +373,7 @@ private function ExecuteCraftingCallbacksUnit takes integer recipe, unit craftin
     set triggerCraftingUnit = craftingUnit
     set triggerCraftedUnit = craftedUnit
     loop
-        exitwhen (i == craftingCallbackUnitTriggersCounter)
+        exitwhen (i >= craftingCallbackUnitTriggersCounter)
         if (IsTriggerEnabled(craftingCallbackUnitTriggers[i])) then
             call ConditionalTriggerExecute(craftingCallbackUnitTriggers[i])
         endif
@@ -394,7 +388,7 @@ private function ExecuteDisassembleCallbacks takes integer recipe, unit crafting
     set triggerCraftedItem = craftedItem
     set triggerCraftedUnit = craftedUnit
     loop
-        exitwhen (i == disassembleCallbackTriggersCounter)
+        exitwhen (i >= disassembleCallbackTriggersCounter)
         if (IsTriggerEnabled(disassembleCallbackTriggers[i])) then
             call ConditionalTriggerExecute(disassembleCallbackTriggers[i])
         endif
@@ -406,7 +400,7 @@ function GetRecipeByItemTypeId takes integer itemTypeId returns integer
     local integer counter = recipesCounter
     local integer recipe = 0
     loop
-        exitwhen (recipe == counter)
+        exitwhen (recipe >= counter)
         if (recipesItemTypeIds[recipe] == itemTypeId) then
             return recipe
         endif
@@ -455,13 +449,13 @@ private function CheckRecipeRequirement takes integer recipe, integer requiremen
         //call BJDebugMsg("CheckRecipeRequirement for recipe " + GetRecipeName(recipe) + " with requirement item " + GetObjectName(requiredItemTypeId))
 
         loop
-            exitwhen (i == bj_MAX_INVENTORY)
+            exitwhen (i >= bj_MAX_INVENTORY)
             set slotItem = UnitItemInSlot(whichUnit, i)
             if (slotItem != null and GetItemTypeId(slotItem) == requiredItemTypeId) then
                 // check the callback for each charge separately
                 set j = 0
                 loop
-                    exitwhen (j == IMaxBJ(GetItemCharges(slotItem), 1))
+                    exitwhen (j >= IMaxBJ(GetItemCharges(slotItem), 1))
                     if (recipeRequirementCallbackTrigger != null) then
                         set triggerRecipe = recipe
                         set triggerCraftingUnit = whichUnit
@@ -503,7 +497,7 @@ private function ConsumeRecipeRequirement takes integer recipe, integer requirem
             set groupUnit = BlzGroupUnitAt(whichGroup, j)
             set i = 0
             loop
-                exitwhen (i == bj_MAX_INVENTORY)
+                exitwhen (i >= bj_MAX_INVENTORY)
                 set slotItem = UnitItemInSlot(groupUnit, i)
                 if (slotItem != null and GetItemTypeId(slotItem) == requiredItemTypeId) then
                     set reducedCharges = charges * recipesRequirementCharges[index]
@@ -870,7 +864,7 @@ function EnableItemCraftingUnit takes unit whichUnit returns nothing
     call SetPagedButtonsSlotsPerPage(whichUnit, MAX_SLOTS)
     set i = 0
     loop
-        exitwhen (i == recipesCounter)
+        exitwhen (i >= recipesCounter)
         //call BJDebugMsg("Recipe " + I2S(i) + ": " + GetObjectName(recipesUIItemTypeIds[i]))
         if (GetRecipeAvailableForPlayer(i, playerId) and ShowRecipeForUnit(i, whichUnit)) then
             if (recipesIsSpacer[i]) then
@@ -934,7 +928,7 @@ function LinkItemCraftingUnitInventories takes unit whichUnit0, unit whichUnit1 
 
         set i = 0
         loop
-            exitwhen (i == BlzGroupGetSize(whichGroup0))
+            exitwhen (i >= BlzGroupGetSize(whichGroup0))
             call SetItemCraftingUnitGroup(BlzGroupUnitAt(whichGroup0, i), whichGroup0)
             set i = i + 1
         endloop
@@ -954,7 +948,7 @@ function LinkItemCraftingGroupInventories takes group source returns group
     local integer i = 1
     if (first != null) then
         loop
-            exitwhen (i == BlzGroupGetSize(source))
+            exitwhen (i >= BlzGroupGetSize(source))
             call LinkItemCraftingUnitInventories(BlzGroupUnitAt(source, i), first)
             set i = i + 1
         endloop
@@ -1045,7 +1039,7 @@ function DisassembleItem takes item soldItem, unit sellingUnit returns integer
         set max = GetRecipeRequirementsCount(recipe)
         set minRequirements = GetRecipeMinRequirements(recipe)
         loop
-            exitwhen (i == max or (minRequirements > 0 and i >= minRequirements))
+            exitwhen (i >= max or (minRequirements > 0 and i >= minRequirements))
             set requirement = CreateItem(GetRecipeRequirementItemTypeId(recipe, i), GetUnitX(sellingUnit), GetUnitY(sellingUnit))
             set charges = GetRecipeRequirementCharges(recipe, i) * count
             if (GetItemCharges(requirement) > 0 or charges > 1) then
@@ -1078,7 +1072,7 @@ function DisassembleUnit takes unit target, unit sellingUnit returns integer
         set max = GetRecipeRequirementsCount(recipe)
         set minRequirements = GetRecipeMinRequirements(recipe)
         loop
-            exitwhen (i == max or (minRequirements > 0 and i >= minRequirements))
+            exitwhen (i >= max or (minRequirements > 0 and i >= minRequirements))
             set requirement = CreateItem(GetRecipeRequirementItemTypeId(recipe, i), GetUnitX(sellingUnit), GetUnitY(sellingUnit))
             set charges = GetRecipeRequirementCharges(recipe, i) * count
             if (GetItemCharges(requirement) > 0 or charges > 1) then
