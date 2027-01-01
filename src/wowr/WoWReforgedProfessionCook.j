@@ -13,7 +13,6 @@ globals
     private integer foodItemTypeIdsCounter = 0
 
     private trigger channelTrigger = CreateTrigger()
-    private trigger constructFinishTrigger = CreateTrigger()
     private trigger useItemTrigger = CreateTrigger()
 endglobals
 
@@ -39,8 +38,8 @@ function AddFoodItemTypeId takes integer itemTypeId returns nothing
 endfunction
 
 function AddCookFirePit takes unit whichUnit returns nothing
-    local integer i = 0
-    local integer max = RECIPE_COOKING
+    local integer i = RECIPE_COOKING
+    local integer max = GetRecipesMax()
     call EnableItemCraftingUnit(whichUnit)
     loop
         exitwhen (i >= max)
@@ -125,20 +124,13 @@ private function TriggerConditionChannel takes nothing returns boolean
     return false
 endfunction
 
-private function TriggerConditionConstructFinish takes nothing returns boolean
-    if (GetUnitTypeId(GetConstructedStructure()) == 'h0U1') then
-        call AddCookFirePit(GetConstructedStructure())
-    endif
-    return false
-endfunction
-
 private function TriggerConditionUseItem takes nothing returns boolean
     local integer itemTypeId = GetItemTypeId(GetManipulatedItem())
-    if (itemTypeId == 'I0X0') then
+    if (itemTypeId == ITEM_WARRIOR_MENU) then
         call WarriorsMenu(GetTriggerUnit())
-    elseif (itemTypeId == 'I0X4') then
+    elseif (itemTypeId == ITEM_RANGER_MENU) then
         call RangersMenu(GetTriggerUnit())
-    elseif (itemTypeId == 'I0X7') then
+    elseif (itemTypeId == ITEM_MAGICIAN_MENU) then
         call MagiciansMenu(GetTriggerUnit())
     endif
     return true
@@ -147,9 +139,6 @@ endfunction
 private function Init takes nothing returns nothing
     call TriggerRegisterAnyUnitEventBJ(channelTrigger, EVENT_PLAYER_UNIT_SPELL_CHANNEL)
     call TriggerAddCondition(channelTrigger, Condition(function TriggerConditionChannel))
-
-    call TriggerRegisterAnyUnitEventBJ(constructFinishTrigger, EVENT_PLAYER_UNIT_CONSTRUCT_FINISH)
-    call TriggerAddCondition(constructFinishTrigger, Condition(function TriggerConditionConstructFinish))
 
     call TriggerRegisterAnyUnitEventBJ(useItemTrigger, EVENT_PLAYER_UNIT_USE_ITEM)
     call TriggerAddCondition(useItemTrigger, Condition( function TriggerConditionUseItem))
