@@ -1779,7 +1779,7 @@ endfunction
 
 private function EnumKill takes nothing returns nothing
     call KillUnit(GetEnumUnit())
-    call DisplayTimedTextToForce(GetPlayersAll(), 30.0, GetPlayerName(GetTriggerPlayer()) + " is killing " + GetUnitName(GetEnumUnit()) + ".")
+    call DisplayTimedTextToForce(GetPlayersAll(), 30.0, GetPlayerNameWithoutTagColored(GetTriggerPlayer()) + " is killing " + GetUnitName(GetEnumUnit()) + ".")
 endfunction
 
 private function CheatKill takes nothing returns nothing
@@ -1791,7 +1791,7 @@ private function EnumFill takes nothing returns nothing
     call SetUnitLifePercentBJ(GetEnumUnit(), 100)
     call SetUnitManaPercentBJ(GetEnumUnit(), 100)
     call UnitResetCooldown(GetEnumUnit())
-    call DisplayTimedTextToForce(GetPlayersAll(), 30.0, GetPlayerName(GetTriggerPlayer()) + " is filling " + GetUnitName(GetEnumUnit()) + ".")
+    call DisplayTimedTextToForce(GetPlayersAll(), 30.0, GetPlayerNameWithoutTagColored(GetTriggerPlayer()) + " is filling " + GetUnitName(GetEnumUnit()) + ".")
 endfunction
 
 private function CheatFill takes nothing returns nothing
