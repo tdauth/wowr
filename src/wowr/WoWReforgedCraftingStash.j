@@ -1,11 +1,11 @@
 library WoWReforgedCraftingStash initializer Init requires Crafting, WoWReforgedProfessions, WoWReforgedBosses, WoWReforgedMapBosses
 
 globals
-    integer RECIPE_BOOTS_OF_TELEPORTATION
-    integer RECIPE_GOBLIN_LAND_MINES
-    integer RECIPE_POTION_OF_GREATER_HEALING
-    integer RECIPE_POTION_OF_GREATER_MANA
-    integer RECIPE_COOKING
+    integer RECIPE_BOOTS_OF_TELEPORTATION = -1
+    integer RECIPE_GOBLIN_LAND_MINES = -1
+    integer RECIPE_POTION_OF_GREATER_HEALING = -1
+    integer RECIPE_POTION_OF_GREATER_MANA = -1
+    integer RECIPE_COOKING = -1
 
     private trigger castTrigger = CreateTrigger()
     private trigger craftItemTrigger = CreateTrigger()
@@ -18,7 +18,7 @@ private function AddRequirementsLegendaryItems takes integer r, integer charges 
     local integer i = 0
     local integer max = GetLegendaryItemsMax()
     loop
-        exitwhen (i == max)
+        exitwhen (i >= max)
         call AddRecipeRequirementItem(r, GetLegendaryItemTypeId(i), charges, false)
         set i = i + 1
     endloop
@@ -96,7 +96,8 @@ private function Init takes nothing returns nothing
     call TriggerAddAction(disassembleTrigger, function TriggerActionOnDisassembleItem)
 
     // UNIQUE
-    set RECIPE_BOOTS_OF_TELEPORTATION = AddRecipe(ITEM_BOOTS_OF_TELEPORTATION, 'I0YJ')
+    set r = AddRecipe(ITEM_BOOTS_OF_TELEPORTATION, 'I0YJ')
+    set RECIPE_BOOTS_OF_TELEPORTATION = r
     call AddRequirementsLegendaryItems(r, 1)
     call SetRecipeMinRequirements(r, 6)
 
@@ -175,8 +176,9 @@ private function Init takes nothing returns nothing
     set r = AddRecipe(ITEM_BOARDS, 'I097')
     call AddRecipeRequirementItem(r, ITEM_BRANCH, 3, true)
 
-    set RECIPE_GOBLIN_LAND_MINES = AddRecipe(ITEM_GOBLIN_LAND_MINES, 'I09B')
-    call AddRecipeRequirementItem(RECIPE_GOBLIN_LAND_MINES, ITEM_BLACK_POWDER, 3, true)
+    set r = AddRecipe(ITEM_GOBLIN_LAND_MINES, 'I09B')
+    set RECIPE_GOBLIN_LAND_MINES = r
+    call AddRecipeRequirementItem(r, ITEM_BLACK_POWDER, 3, true)
 
     call AddRecipeSpacer(GetLocalizedStringSafe("PAGE_TITLE_MISC"))
 
@@ -184,13 +186,15 @@ private function Init takes nothing returns nothing
     set r = AddRecipe(ITEM_POTION_OF_HEALING, 'I093')
     call AddRecipeRequirementItem(r, ITEM_HEALING_HERB, 3, true)
 
-    set RECIPE_POTION_OF_GREATER_HEALING = AddRecipe(ITEM_POTION_OF_GREATER_HEALING, 'I10Z')
+    set r = AddRecipe(ITEM_POTION_OF_GREATER_HEALING, 'I10Z')
+    set RECIPE_POTION_OF_GREATER_HEALING = r
     call AddRecipeRequirementItem(r, ITEM_HEALING_HERB, 5, true)
 
     set r = AddRecipe(ITEM_POTION_OF_MANA, 'I091')
     call AddRecipeRequirementItem(r, ITEM_MANA_HERB, 3, true)
 
-    set RECIPE_POTION_OF_GREATER_MANA = AddRecipe(ITEM_POTION_OF_GREATER_MANA, 'I111')
+    set r = AddRecipe(ITEM_POTION_OF_GREATER_MANA, 'I111')
+    set RECIPE_POTION_OF_GREATER_MANA = r
     call AddRecipeRequirementItem(r, ITEM_MANA_HERB, 5, true)
 
     set r = AddRecipe(ITEM_POTION_OF_INVISIBILITY, 'I112')
@@ -307,6 +311,7 @@ private function Init takes nothing returns nothing
 
     // COOK
     set r = AddRecipe(ITEM_FISH_MENU, 'I0WQ')
+    set RECIPE_COOKING = r
     call AddRecipeRequirementItem(r, ITEM_FISH, 3, true)
     call AddRecipeRequirementItem(r, ITEM_LEMON, 1, true)
 
