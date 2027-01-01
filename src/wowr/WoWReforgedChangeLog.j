@@ -260,6 +260,7 @@ private function Init takes nothing returns nothing
     call AddChange("Change hotkey of ability Summon Wall of class Geomancer.")
     call AddChange("Add JASS function GetUnitsSelected to library SelectionUnitls.")
     call AddChange("Order fake command button abilities for all selected units of a player at once.")
+    call AddChange("Scale down model of boss Archimonde.")
 
 static if (MAP_DEBUG_MODE_ENABLED) then
     call AddVersion("4.6")

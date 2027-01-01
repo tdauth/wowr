@@ -2214,7 +2214,7 @@ STRING 369
 }
 
 STRING 370
-// Destructibles: B00H (Dummy), Name (Name)
+// Units: n0CC (Dummy), Name (Name)
 {
 Dummy
 }
@@ -2238,7 +2238,7 @@ The Alchemist uses gathered herbs and minerals to create a Mana Stone.
 }
 
 STRING 374
-// Upgrades: R07U (Freezing Breath), Hotkey (Hotkey)
+// Units: H00W (Wizard), Hotkey (Hotkey)
 {
 W
 }
@@ -2616,7 +2616,7 @@ STRING 436
 }
 
 STRING 437
-// Upgrades: R088 (Flak Cannons), Hotkey (Hotkey)
+// Units: ushp (Undead Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -3680,13 +3680,13 @@ R
 }
 
 STRING 617
-// Units: H00W (Wizard), Hotkey (Hotkey)
+// Units: n03T (Goblin War Zeppelin), Hotkey (Hotkey)
 {
 W
 }
 
 STRING 618
-// Units: n03T (Goblin War Zeppelin), Hotkey (Hotkey)
+// Units: n04X (War Golem), Hotkey (Hotkey)
 {
 W
 }
@@ -3734,7 +3734,7 @@ Dummy Mark Target
 }
 
 STRING 626
-// Units: ushp (Undead Shipyard), Hotkey (Hotkey)
+// Units: hshy (Human Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -4634,7 +4634,7 @@ Hero Skins
 }
 
 STRING 788
-// Units: hshy (Human Shipyard), Hotkey (Hotkey)
+// Units: oshy (Orc Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -4803,7 +4803,7 @@ Drunken Aura
 }
 
 STRING 839
-// Units: n04X (War Golem), Hotkey (Hotkey)
+// Units: e00M (War Eagle), Hotkey (Hotkey)
 {
 W
 }
@@ -5549,7 +5549,7 @@ Y
 }
 
 STRING 967
-// Units: oshy (Orc Shipyard), Hotkey (Hotkey)
+// Units: eshy (Night Elf Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -5669,7 +5669,7 @@ STRING 986
 }
 
 STRING 987
-// Units: e00M (War Eagle), Hotkey (Hotkey)
+// Units: h04Q (Wall), Hotkey (Hotkey)
 {
 W
 }
@@ -5741,7 +5741,7 @@ M
 }
 
 STRING 1000
-// Units: h04Q (Wall), Hotkey (Hotkey)
+// Units: n05Q (Naga Whaler), Hotkey (Hotkey)
 {
 W
 }
@@ -6178,7 +6178,7 @@ Gar'dal Grimsight,Negal Fireye,Kazil Darkeye,Magis Coldeye,Bale Bleakstare,Gorr 
 }
 
 STRING 1075
-// Units: eshy (Night Elf Shipyard), Hotkey (Hotkey)
+// Units: nzep (Zeppelin), Hotkey (Hotkey)
 {
 S
 }
@@ -6268,7 +6268,7 @@ Gryphon Mount
 }
 
 STRING 1090
-// Units: n05Q (Naga Whaler), Hotkey (Hotkey)
+// Units: o01Z (Antimagic Ward), Hotkey (Hotkey)
 {
 W
 }
@@ -6292,7 +6292,7 @@ L
 }
 
 STRING 1094
-// Units: o01Z (Antimagic Ward), Hotkey (Hotkey)
+// Units: H09B (Ghostly Archmage), Hotkey (Hotkey)
 {
 W
 }
@@ -6616,7 +6616,7 @@ STRING 1157
 }
 
 STRING 1158
-// Units: H09B (Ghostly Archmage), Hotkey (Hotkey)
+// Units: h09H (Water Elemental), Hotkey (Hotkey)
 {
 W
 }
@@ -8169,7 +8169,7 @@ Purchase Wolf Spirit Hood
 }
 
 STRING 1419
-// Units: nzep (Zeppelin), Hotkey (Hotkey)
+// Units: Hgam (Ghostly Archmage), Hotkey (Hotkey)
 {
 S
 }
@@ -8229,7 +8229,7 @@ Talisman of Spell Protection
 }
 
 STRING 1429
-// Units: Hgam (Ghostly Archmage), Hotkey (Hotkey)
+// Units: nshp (Goblin Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -8283,19 +8283,19 @@ STRING 1437
 }
 
 STRING 1438
-// Units: nshp (Goblin Shipyard), Hotkey (Hotkey)
-{
-S
-}
-
-STRING 1439
 // Units: u00D (Shrine), Hotkey (Hotkey)
 {
 S
 }
 
-STRING 1440
+STRING 1439
 // Units: n019 (Fel Stalker), Hotkey (Hotkey)
+{
+S
+}
+
+STRING 1440
+// Units: h010 (Human Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -8499,7 +8499,7 @@ F
 }
 
 STRING 1474
-// Units: h010 (Human Shipyard), Hotkey (Hotkey)
+// Units: o009 (Orc Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -9087,7 +9087,7 @@ STRING 1571
 }
 
 STRING 1572
-// Units: h09H (Water Elemental), Hotkey (Hotkey)
+// Units: n086 (Wizard), Hotkey (Hotkey)
 {
 W
 }
@@ -9525,7 +9525,7 @@ P
 }
 
 STRING 1645
-// Units: o009 (Orc Shipyard), Hotkey (Hotkey)
+// Units: u00K (Undead Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -9627,7 +9627,7 @@ Elemental Lord
 }
 
 STRING 1662
-// Units: n086 (Wizard), Hotkey (Hotkey)
+// Units: n087 (Apprentice Wizard), Hotkey (Hotkey)
 {
 W
 }
@@ -9849,7 +9849,7 @@ STRING 1698
 }
 
 STRING 1699
-// Units: u00K (Undead Shipyard), Hotkey (Hotkey)
+// Units: e009 (Night Elf Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -10035,7 +10035,7 @@ STRING 1729
 }
 
 STRING 1730
-// Units: e009 (Night Elf Shipyard), Hotkey (Hotkey)
+// Units: o00A (Draenei Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -10113,7 +10113,7 @@ STRING 1742
 }
 
 STRING 1743
-// Units: n087 (Apprentice Wizard), Hotkey (Hotkey)
+// Units: o02X (Move Bridge Down), Hotkey (Hotkey)
 {
 W
 }
@@ -10575,7 +10575,7 @@ STRING 1819
 }
 
 STRING 1820
-// Units: o02X (Move Bridge Down), Hotkey (Hotkey)
+// Units: h0DM (Air Wall), Hotkey (Hotkey)
 {
 W
 }
@@ -13600,7 +13600,7 @@ Adds one target to the attacks of the hero.
 }
 
 STRING 2493
-// Units: h0DM (Air Wall), Hotkey (Hotkey)
+// Units: h0DZ (Wall), Hotkey (Hotkey)
 {
 W
 }
@@ -14572,7 +14572,7 @@ Build Tiny Bandit Shipyard
 }
 
 STRING 2658
-// Units: o00A (Draenei Shipyard), Hotkey (Hotkey)
+// Units: n01N (Draenei Shop), Hotkey (Hotkey)
 {
 S
 }
@@ -14950,7 +14950,7 @@ STRING 2796
 }
 
 STRING 2799
-// Units: n01N (Draenei Shop), Hotkey (Hotkey)
+// Units: o00E (Furbolg Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -14986,7 +14986,7 @@ X
 }
 
 STRING 2807
-// Units: h0DZ (Wall), Hotkey (Hotkey)
+// Units: h0E0 (Ground Wall), Hotkey (Hotkey)
 {
 W
 }
@@ -15208,7 +15208,7 @@ P
 }
 
 STRING 2866
-// Units: h0E0 (Ground Wall), Hotkey (Hotkey)
+// Units: h0EK (Air Wall), Hotkey (Hotkey)
 {
 W
 }
@@ -15646,7 +15646,7 @@ Summon Sea Giant
 }
 
 STRING 2991
-// Units: o00E (Furbolg Shipyard), Hotkey (Hotkey)
+// Units: h01S (Freelancer Shop), Hotkey (Hotkey)
 {
 S
 }
@@ -15670,49 +15670,49 @@ D
 }
 
 STRING 2998
-// Units: h01S (Freelancer Shop), Hotkey (Hotkey)
-{
-S
-}
-
-STRING 2999
 // Units: o01B (Goblin Shipyard), Hotkey (Hotkey)
 {
 S
 }
 
-STRING 3000
+STRING 2999
 // Units: h02K (Goblin Steam Roller), Hotkey (Hotkey)
 {
 S
 }
 
-STRING 3001
+STRING 3000
 // Units: o01J (Railway South), Hotkey (Hotkey)
 {
 S
 }
 
-STRING 3002
+STRING 3001
 // Units: h038 (Dwarf Shipyard), Hotkey (Hotkey)
 {
 S
 }
 
-STRING 3003
+STRING 3002
 // Units: h04Y (High Elf Shipyard), Hotkey (Hotkey)
 {
 S
 }
 
-STRING 3004
+STRING 3003
 // Units: e00O (Naga Shipyard), Hotkey (Hotkey)
 {
 S
 }
 
-STRING 3005
+STRING 3004
 // Units: h05G (Kul Tiras Shipyard), Hotkey (Hotkey)
+{
+S
+}
+
+STRING 3005
+// Units: N07D (Goblin Shredder), Hotkey (Hotkey)
 {
 S
 }
@@ -15736,13 +15736,13 @@ Ping Destination
 }
 
 STRING 3010
-// Units: N07D (Goblin Shredder), Hotkey (Hotkey)
+// Units: u017 (Demon Shipyard), Hotkey (Hotkey)
 {
 S
 }
 
 STRING 3011
-// Units: u017 (Demon Shipyard), Hotkey (Hotkey)
+// Units: h09D (Arcane Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -16540,7 +16540,7 @@ This unit is a slave. It is a weak warrior which costs no food and fights for yo
 }
 
 STRING 3183
-// Units: h0EK (Air Wall), Hotkey (Hotkey)
+// Units: H0GO (Goblin Submarine), Hotkey (Hotkey)
 {
 W
 }
@@ -16816,7 +16816,7 @@ Rumblefitz
 }
 
 STRING 3262
-// Units: h09D (Arcane Shipyard), Hotkey (Hotkey)
+// Units: h09G (Sand Elemental), Hotkey (Hotkey)
 {
 S
 }
@@ -16984,7 +16984,7 @@ Slave Master Master Training
 }
 
 STRING 3308
-// Units: h09G (Sand Elemental), Hotkey (Hotkey)
+// Units: h0AA (Sage), Hotkey (Hotkey)
 {
 S
 }
@@ -17908,13 +17908,13 @@ STRING 3468
 }
 
 STRING 3479
-// Units: H0GO (Goblin Submarine), Hotkey (Hotkey)
+// Units: h0IK (Warrior), Hotkey (Hotkey)
 {
 W
 }
 
 STRING 3480
-// Units: h0IK (Warrior), Hotkey (Hotkey)
+// Units: O04G (Wolf Rider), Hotkey (Hotkey)
 {
 W
 }
@@ -19144,7 +19144,7 @@ Further increases the ranged attack damage of Draenei Harbringers, Draenei Seers
 }
 
 STRING 3769
-// Units: O04G (Wolf Rider), Hotkey (Hotkey)
+// Units: n0CO (Ice Troll Warlord), Hotkey (Hotkey)
 {
 W
 }
@@ -19198,7 +19198,7 @@ R
 }
 
 STRING 3780
-// Units: h0AA (Sage), Hotkey (Hotkey)
+// Units: o02Y (Move Bridge Up), Hotkey (Hotkey)
 {
 S
 }
@@ -19804,7 +19804,7 @@ Altar of Pain
 }
 
 STRING 3928
-// Units: o02Y (Move Bridge Up), Hotkey (Hotkey)
+// Units: h0IM (Spear Carrier), Hotkey (Hotkey)
 {
 S
 }
@@ -19822,7 +19822,7 @@ Unique - Mask of Death
 }
 
 STRING 3932
-// Units: n0CO (Ice Troll Warlord), Hotkey (Hotkey)
+// Units: O04Y (Witch Doctor), Hotkey (Hotkey)
 {
 W
 }
@@ -19966,7 +19966,7 @@ Adds an additional poison effect to Hydras', Snap Dragon and Tidal Wyrms' attack
 }
 
 STRING 3963
-// Units: O04Y (Witch Doctor), Hotkey (Hotkey)
+// Units: n0EJ (Nerubian Webspinner), Hotkey (Hotkey)
 {
 W
 }
@@ -20038,7 +20038,7 @@ STRING 3977
 }
 
 STRING 3978
-// Units: n0EJ (Nerubian Webspinner), Hotkey (Hotkey)
+// Units: o05E (Ancient Ward), Hotkey (Hotkey)
 {
 W
 }
@@ -21400,7 +21400,7 @@ Build Furbolg Shipyard
 }
 
 STRING 4401
-// Units: h0IM (Spear Carrier), Hotkey (Hotkey)
+// Units: h0IN (Vrykul Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -21844,7 +21844,7 @@ STRING 4480
 }
 
 STRING 4481
-// Units: h0IN (Vrykul Shipyard), Hotkey (Hotkey)
+// Units: h0JB (Worgen Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -21964,7 +21964,7 @@ R
 }
 
 STRING 4508
-// Units: o05E (Ancient Ward), Hotkey (Hotkey)
+// Units: n0H6 (Harvest Cart), Hotkey (Hotkey)
 {
 W
 }
@@ -22183,7 +22183,7 @@ STRING 4543
 }
 
 STRING 4544
-// Units: h0JB (Worgen Shipyard), Hotkey (Hotkey)
+// Units: O04L (Spirit Walker), Hotkey (Hotkey)
 {
 S
 }
@@ -22213,7 +22213,7 @@ X
 }
 
 STRING 4549
-// Units: n0H6 (Harvest Cart), Hotkey (Hotkey)
+// Units: n0HO (Ogre Warlock), Hotkey (Hotkey)
 {
 W
 }
@@ -22453,7 +22453,7 @@ Summon Gruul the Dragonkiller
 }
 
 STRING 4634
-// Units: O04L (Spirit Walker), Hotkey (Hotkey)
+// Units: O04M (Spirit Walker), Hotkey (Hotkey)
 {
 S
 }
@@ -22651,7 +22651,7 @@ G
 }
 
 STRING 4686
-// Units: O04M (Spirit Walker), Hotkey (Hotkey)
+// Units: e01D (Cloud Serpent), Hotkey (Hotkey)
 {
 S
 }
@@ -22912,13 +22912,13 @@ R
 }
 
 STRING 4730
-// Units: n0HO (Ogre Warlock), Hotkey (Hotkey)
+// Units: N0HY (Siege Golem), Hotkey (Hotkey)
 {
 W
 }
 
 STRING 4731
-// Units: N0HY (Siege Golem), Hotkey (Hotkey)
+// Units: n0LI (Kobold Warrior), Hotkey (Hotkey)
 {
 W
 }
@@ -23008,7 +23008,7 @@ STRING 4745
 }
 
 STRING 4746
-// Units: n0LI (Kobold Warrior), Hotkey (Hotkey)
+// Units: O0AK (Shaman), Hotkey (Hotkey)
 {
 W
 }
@@ -23692,7 +23692,7 @@ Web
 }
 
 STRING 4878
-// Units: O0AK (Shaman), Hotkey (Hotkey)
+// Units: H05U (Dark Wizard), Hotkey (Hotkey)
 {
 W
 }
@@ -24406,7 +24406,7 @@ War Stomp
 }
 
 STRING 5049
-// Units: H05U (Dark Wizard), Hotkey (Hotkey)
+// Units: n09K (Skeleton Warrior), Hotkey (Hotkey)
 {
 W
 }
@@ -25060,7 +25060,7 @@ Tidal Guardians summon a Tidal Wyrm when dying who defends your town.
 }
 
 STRING 5179
-// Units: e01D (Cloud Serpent), Hotkey (Hotkey)
+// Units: H0K7 (Spellbreaker), Hotkey (Hotkey)
 {
 S
 }
@@ -25204,7 +25204,7 @@ STRING 5205
 }
 
 STRING 5208
-// Units: H0K7 (Spellbreaker), Hotkey (Hotkey)
+// Units: o051 (Troll Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -25222,7 +25222,7 @@ E
 }
 
 STRING 5211
-// Units: n09K (Skeleton Warrior), Hotkey (Hotkey)
+// Units: n0E6 (Banner Shop), Hotkey (Hotkey)
 {
 W
 }
@@ -26962,7 +26962,7 @@ D
 }
 
 STRING 5573
-// Units: n0E6 (Banner Shop), Hotkey (Hotkey)
+// Items: tdex (Tome of Agility), Hotkey (Hotkey)
 {
 W
 }
@@ -27814,7 +27814,7 @@ Hire Dragonkin Citizen (female)
 }
 
 STRING 5748
-// Units: o051 (Troll Shipyard), Hotkey (Hotkey)
+// Units: h0MW (Spiked Trap), Hotkey (Hotkey)
 {
 S
 }
@@ -28732,7 +28732,7 @@ STRING 5910
 }
 
 STRING 5911
-// Units: h0MW (Spiked Trap), Hotkey (Hotkey)
+// Units: h0NB (Lordaeron Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -29662,7 +29662,7 @@ STRING 6081
 }
 
 STRING 6082
-// Items: tdex (Tome of Agility), Hotkey (Hotkey)
+// Items: I02V (Magical Cutter), Hotkey (Hotkey)
 {
 W
 }
@@ -29806,7 +29806,7 @@ STRING 6105
 }
 
 STRING 6106
-// Units: h0NB (Lordaeron Shipyard), Hotkey (Hotkey)
+// Units: h0OL (Human Fire Ship), Hotkey (Hotkey)
 {
 S
 }
@@ -29818,7 +29818,7 @@ Q
 }
 
 STRING 6108
-// Items: I02V (Magical Cutter), Hotkey (Hotkey)
+// Items: I043 (Mana Heal), Hotkey (Hotkey)
 {
 W
 }
@@ -29914,7 +29914,7 @@ Tidal Guardians summon a Tidal Wyrm when dying who defends your town.
 }
 
 STRING 6155
-// Units: h0OL (Human Fire Ship), Hotkey (Hotkey)
+// Units: n0FE (Spearman), Hotkey (Hotkey)
 {
 S
 }
@@ -30130,7 +30130,7 @@ The Dragon Breeder uses his knowledge to create a Tiny Dragon Roost.
 }
 
 STRING 6199
-// Units: n0FE (Spearman), Hotkey (Hotkey)
+// Units: o064 (Tuskarr Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -30316,7 +30316,7 @@ rlev
 }
 
 STRING 6238
-// Units: o064 (Tuskarr Shipyard), Hotkey (Hotkey)
+// Units: n0G9 (Murloc Shadowcaster), Hotkey (Hotkey)
 {
 S
 }
@@ -30538,7 +30538,7 @@ Q
 }
 
 STRING 6336
-// Items: I043 (Mana Heal), Hotkey (Hotkey)
+// Items: I05R (Warlord), Hotkey (Hotkey)
 {
 W
 }
@@ -30892,7 +30892,7 @@ The Necromancer uses his gathered herbs and minerals to create a Tiny Necromance
 }
 
 STRING 6438
-// Units: n0G9 (Murloc Shadowcaster), Hotkey (Hotkey)
+// Units: n0GM (Ogre Stone Thrower), Hotkey (Hotkey)
 {
 S
 }
@@ -30976,7 +30976,7 @@ STRING 6476
 }
 
 STRING 6477
-// Items: I05R (Warlord), Hotkey (Hotkey)
+// Items: I05W (Second Race), Hotkey (Hotkey)
 {
 W
 }
@@ -30988,7 +30988,7 @@ Hire Nathrezim
 }
 
 STRING 6479
-// Items: I05W (Second Race), Hotkey (Hotkey)
+// Items: I063 (Orgrimmar (Barrens)), Hotkey (Hotkey)
 {
 W
 }
@@ -31171,13 +31171,13 @@ Backpack
 }
 
 STRING 6524
-// Items: I063 (Orgrimmar (Barrens)), Hotkey (Hotkey)
+// Items: I06A (Random Race), Hotkey (Hotkey)
 {
 W
 }
 
 STRING 6525
-// Items: I06A (Random Race), Hotkey (Hotkey)
+// Items: I06B (Orc), Hotkey (Hotkey)
 {
 W
 }
@@ -31189,7 +31189,7 @@ N
 }
 
 STRING 6527
-// Items: I06B (Orc), Hotkey (Hotkey)
+// Items: I06O (Alchemist), Hotkey (Hotkey)
 {
 W
 }
@@ -31207,25 +31207,25 @@ Q
 }
 
 STRING 6531
-// Items: I06O (Alchemist), Hotkey (Hotkey)
-{
-W
-}
-
-STRING 6532
 // Items: I06X (Kul Tiras), Hotkey (Hotkey)
 {
 W
 }
 
-STRING 6533
+STRING 6532
 // Items: I07A (Equipment Bag), Hotkey (Hotkey)
 {
 W
 }
 
-STRING 6534
+STRING 6533
 // Items: I07D (Restoration Stone), Hotkey (Hotkey)
+{
+W
+}
+
+STRING 6534
+// Items: I099 (Craft Restoration Stone), Hotkey (Hotkey)
 {
 W
 }
@@ -31531,7 +31531,7 @@ Open Gate
 }
 
 STRING 6611
-// Units: n0GM (Ogre Stone Thrower), Hotkey (Hotkey)
+// Units: e01V (Pandaren Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -31603,7 +31603,7 @@ Grand Master Enchanting Formula
 }
 
 STRING 6677
-// Units: e01V (Pandaren Shipyard), Hotkey (Hotkey)
+// Units: e026 (High Elf Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -31693,7 +31693,7 @@ Unique - Remornia
 }
 
 STRING 6693
-// Items: I099 (Craft Restoration Stone), Hotkey (Hotkey)
+// Items: I09J (Witch Doctor), Hotkey (Hotkey)
 {
 W
 }
@@ -31753,13 +31753,13 @@ T
 }
 
 STRING 6711
-// Items: I09J (Witch Doctor), Hotkey (Hotkey)
+// Items: I09U (Orb of Wind), Hotkey (Hotkey)
 {
 W
 }
 
 STRING 6713
-// Units: e026 (High Elf Shipyard), Hotkey (Hotkey)
+// Units: o07C (Ogre Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -31789,7 +31789,7 @@ Purchase Pickpocketing
 }
 
 STRING 6718
-// Items: I09U (Orb of Wind), Hotkey (Hotkey)
+// Items: I0KB (Tiny Wind Mill), Hotkey (Hotkey)
 {
 W
 }
@@ -31813,7 +31813,7 @@ Purchase Grand Master Enchanting Formula
 }
 
 STRING 6722
-// Items: I0KB (Tiny Wind Mill), Hotkey (Hotkey)
+// Items: I0RP (+1 Agility), Hotkey (Hotkey)
 {
 W
 }
@@ -31945,13 +31945,13 @@ Mystical Hero, adept at ranged assaults. Can learn Teleportation, Far Sight, Mas
 }
 
 STRING 6749
-// Items: I0RP (+1 Agility), Hotkey (Hotkey)
+// Items: I0SC (Satyr), Hotkey (Hotkey)
 {
 W
 }
 
 STRING 6750
-// Items: I0SC (Satyr), Hotkey (Hotkey)
+// Items: I0T3 (Combiner), Hotkey (Hotkey)
 {
 W
 }
@@ -32287,13 +32287,13 @@ R
 }
 
 STRING 6888
-// Items: I0T3 (Combiner), Hotkey (Hotkey)
+// Items: I0XU (Fel Orc), Hotkey (Hotkey)
 {
 W
 }
 
 STRING 6889
-// Items: I0XU (Fel Orc), Hotkey (Hotkey)
+// Items: I0XZ (Faceless One), Hotkey (Hotkey)
 {
 W
 }
@@ -32587,7 +32587,7 @@ STRING 6972
 }
 
 STRING 6973
-// Units: o07C (Ogre Shipyard), Hotkey (Hotkey)
+// Units: h0RG (Stormwind Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -33055,7 +33055,7 @@ R
 }
 
 STRING 7062
-// Items: I0XZ (Faceless One), Hotkey (Hotkey)
+// Items: I0ZS (Random Start Location), Hotkey (Hotkey)
 {
 W
 }
@@ -33097,13 +33097,13 @@ Banner Stormwind
 }
 
 STRING 7073
-// Items: I0ZS (Random Start Location), Hotkey (Hotkey)
+// Items: I12R (Item Gavel), Hotkey (Hotkey)
 {
 W
 }
 
 STRING 7074
-// Items: I12R (Item Gavel), Hotkey (Hotkey)
+// Items: I18G (Tiny Animal Pen), Hotkey (Hotkey)
 {
 W
 }
@@ -33295,7 +33295,7 @@ R
 }
 
 STRING 7165
-// Units: h0RG (Stormwind Shipyard), Hotkey (Hotkey)
+// Units: h0U2 (Fishing Port), Hotkey (Hotkey)
 {
 S
 }
@@ -33361,13 +33361,13 @@ R
 }
 
 STRING 7179
-// Items: I18G (Tiny Animal Pen), Hotkey (Hotkey)
+// Items: I195 (Tiny Barn), Hotkey (Hotkey)
 {
 W
 }
 
 STRING 7180
-// Items: I195 (Tiny Barn), Hotkey (Hotkey)
+// Items: I0OC (Echo Isles), Hotkey (Hotkey)
 {
 W
 }
@@ -33517,7 +33517,7 @@ Q
 }
 
 STRING 7259
-// Items: I0OC (Echo Isles), Hotkey (Hotkey)
+// Items: I0OF (Darkspear Islands), Hotkey (Hotkey)
 {
 W
 }
@@ -33925,7 +33925,7 @@ Increases the level of all heroes owned by player Bosses by 10.
 }
 
 STRING 7414
-// Items: I0OF (Darkspear Islands), Hotkey (Hotkey)
+// Items: I07X (Random Class), Hotkey (Hotkey)
 {
 W
 }
@@ -33949,7 +33949,7 @@ STRING 7417
 }
 
 STRING 7418
-// Items: I07X (Random Class), Hotkey (Hotkey)
+// Abilities: ACcv (Crushing Wave), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -34039,7 +34039,7 @@ Q
 }
 
 STRING 7433
-// Abilities: ACcv (Crushing Wave), Hotkey (Hotkey - Normal)
+// Abilities: A00I (Herbalism - Advanced), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -34759,7 +34759,7 @@ Web
 }
 
 STRING 7641
-// Abilities: A00I (Herbalism - Advanced), Hotkey (Hotkey - Normal)
+// Abilities: A08P (Immortality), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -35281,13 +35281,13 @@ T
 }
 
 STRING 7729
-// Units: h0U2 (Fishing Port), Hotkey (Hotkey)
+// Units: n0J9 (Shark), Hotkey (Hotkey)
 {
 S
 }
 
 STRING 7730
-// Units: n0J9 (Shark), Hotkey (Hotkey)
+// Units: n0L6 (Satyr), Hotkey (Hotkey)
 {
 S
 }
@@ -35323,7 +35323,7 @@ Increases Succubus' mana capacity, mana regeneration rate, hit points, and gives
 }
 
 STRING 7736
-// Units: n0L6 (Satyr), Hotkey (Hotkey)
+// Units: h0WJ (Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -37054,7 +37054,7 @@ Craft Tomes of Greater Experince.
 }
 
 STRING 8077
-// Units: h0WJ (Shipyard), Hotkey (Hotkey)
+// Units: h0WN (Gnome Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -37066,7 +37066,7 @@ Cunning Hero, adept at manipulating opponents. Can learn Silence, Holy Light, Un
 }
 
 STRING 8079
-// Units: h0WN (Gnome Shipyard), Hotkey (Hotkey)
+// Units: o09W (Freelancer Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -37150,7 +37150,7 @@ Automatically brings the Hero back to life with <A1UT,DataB1> hit points when th
 }
 
 STRING 8093
-// Units: o09W (Freelancer Shipyard), Hotkey (Hotkey)
+// Units: u037 (Nerubian Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -37276,7 +37276,7 @@ STRING 8113
 }
 
 STRING 8114
-// Units: u037 (Nerubian Shipyard), Hotkey (Hotkey)
+// Units: o09X (Fel Orc Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -37366,7 +37366,7 @@ The Weapon Smithing uses his knowledge to create a Weapon Forging Hammer.
 }
 
 STRING 8129
-// Units: o09X (Fel Orc Shipyard), Hotkey (Hotkey)
+// Units: n0MG (Centaur Sorcerer), Hotkey (Hotkey)
 {
 S
 }
@@ -37612,7 +37612,7 @@ Mystical Hero, adept at using nature spells. Can learn Mass Rejuvenation, Mass F
 }
 
 STRING 8189
-// Units: n0MG (Centaur Sorcerer), Hotkey (Hotkey)
+// Units: h0YJ (Kul Tiras Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -38239,13 +38239,13 @@ STRING 8302
 }
 
 STRING 8304
-// Units: h0YJ (Kul Tiras Shipyard), Hotkey (Hotkey)
+// Units: o0B6 (Kobold Shipyard), Hotkey (Hotkey)
 {
 S
 }
 
 STRING 8305
-// Units: o0B6 (Kobold Shipyard), Hotkey (Hotkey)
+// Units: h07O (Bandit Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -39157,7 +39157,7 @@ Call upon the spirit of Gnomebot to save you.
 }
 
 STRING 8477
-// Units: h07O (Bandit Shipyard), Hotkey (Hotkey)
+// Units: n09Y (Salamander), Hotkey (Hotkey)
 {
 S
 }
@@ -39241,7 +39241,7 @@ P
 }
 
 STRING 8512
-// Units: n09Y (Salamander), Hotkey (Hotkey)
+// Units: u01O (Dungeon Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -39271,7 +39271,7 @@ L
 }
 
 STRING 8518
-// Abilities: A08P (Immortality), Hotkey (Hotkey - Normal)
+// Abilities: A09S (Include Unit for Savecode), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -39487,13 +39487,13 @@ The Jewelcrafter uses his gathered jewels to craft a Golden Crown.
 }
 
 STRING 8561
-// Units: u01O (Dungeon Shipyard), Hotkey (Hotkey)
+// Units: o04E (Dragonkin Shipyard), Hotkey (Hotkey)
 {
 S
 }
 
 STRING 8562
-// Units: o04E (Dragonkin Shipyard), Hotkey (Hotkey)
+// Units: e019 (Blood Elf Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -39613,13 +39613,13 @@ D
 }
 
 STRING 8602
-// Units: e019 (Blood Elf Shipyard), Hotkey (Hotkey)
+// Units: h0AT (Shipyard), Hotkey (Hotkey)
 {
 S
 }
 
 STRING 8603
-// Units: h0AT (Shipyard), Hotkey (Hotkey)
+// Units: o016 (Draenei Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -40039,7 +40039,7 @@ Flame Storm
 }
 
 STRING 8687
-// Units: o016 (Draenei Shipyard), Hotkey (Hotkey)
+// Units: o007 (Tauren Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -40327,19 +40327,19 @@ STRING 8792
 }
 
 STRING 8801
-// Abilities: A09S (Include Unit for Savecode), Hotkey (Hotkey - Normal)
-{
-W
-}
-
-STRING 8802
 // Abilities: A0AV (Convert Into Orc), Hotkey (Hotkey - Normal)
 {
 W
 }
 
-STRING 8803
+STRING 8802
 // Abilities: A0K5 (Finish Construction), Hotkey (Hotkey - Normal)
+{
+W
+}
+
+STRING 8803
+// Abilities: A0MF (Connect with Destination), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -40501,13 +40501,13 @@ R
 }
 
 STRING 8955
-// Abilities: A0MF (Connect with Destination), Hotkey (Hotkey - Normal)
+// Abilities: A0MZ (Link Crafting Stash), Hotkey (Hotkey - Normal)
 {
 W
 }
 
 STRING 8956
-// Abilities: A0MZ (Link Crafting Stash), Hotkey (Hotkey - Normal)
+// Abilities: A0PH (Enable Wandering), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -40585,7 +40585,7 @@ Wizard
 }
 
 STRING 9137
-// Abilities: A0PH (Enable Wandering), Hotkey (Hotkey - Normal)
+// Abilities: A0PI (Disable Wandering), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -40921,13 +40921,13 @@ R
 }
 
 STRING 9473
-// Abilities: A0PI (Disable Wandering), Hotkey (Hotkey - Normal)
+// Abilities: A0QF (Mass Slow), Hotkey (Hotkey - Normal)
 {
 W
 }
 
 STRING 9474
-// Abilities: A0QF (Mass Slow), Hotkey (Hotkey - Normal)
+// Abilities: A0TU (Charge), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -40975,7 +40975,7 @@ R
 }
 
 STRING 9595
-// Abilities: A0TU (Charge), Hotkey (Hotkey - Normal)
+// Abilities: A0YZ (Cancel), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -40987,7 +40987,7 @@ Holy Aura
 }
 
 STRING 9615
-// Abilities: A0YZ (Cancel), Hotkey (Hotkey - Normal)
+// Abilities: Leav (Healing Wave), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -41137,7 +41137,7 @@ Necromancer Meat Wagon
 }
 
 STRING 9678
-// Abilities: Leav (Healing Wave), Hotkey (Hotkey - Normal)
+// Abilities: A149 (Mass Death Coil), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -41173,7 +41173,7 @@ STRING 9747
 }
 
 STRING 9749
-// Abilities: A149 (Mass Death Coil), Hotkey (Hotkey - Normal)
+// Abilities: A16T (Water), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -41323,13 +41323,13 @@ STRING 9895
 }
 
 STRING 9903
-// Abilities: A16T (Water), Hotkey (Hotkey - Normal)
+// Abilities: A173 (Mass Bloodlust), Hotkey (Hotkey - Normal)
 {
 W
 }
 
 STRING 9904
-// Abilities: A173 (Mass Bloodlust), Hotkey (Hotkey - Normal)
+// Abilities: A1E3 (Summon Wall), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -41515,7 +41515,7 @@ The Witch Doctor uses his knowledge to create Peace Wards.
 }
 
 STRING 10076
-// Units: o007 (Tauren Shipyard), Hotkey (Hotkey)
+// Units: e00U (Murloc Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -41557,7 +41557,7 @@ The Loreamster uses his knowledge to create a Arcane Scroll.
 }
 
 STRING 10085
-// Units: e00U (Murloc Shipyard), Hotkey (Hotkey)
+// Units: u00U (Faceless One Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -42703,7 +42703,7 @@ The Sorcerer uses his knowledge to create a Wand of Telekinesis.
 }
 
 STRING 10319
-// Units: u00U (Faceless One Shipyard), Hotkey (Hotkey)
+// Units: e023 (Satyr Shipyard), Hotkey (Hotkey)
 {
 S
 }
@@ -42715,7 +42715,7 @@ Craft wands with temporary effects and multiple charges:|n- Wand of Neutralizati
 }
 
 STRING 10321
-// Abilities: A1E3 (Summon Wall), Hotkey (Hotkey - Normal)
+// Abilities: A1G4 (Orb of Annihilation), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -42871,7 +42871,7 @@ STRING 10375
 }
 
 STRING 10376
-// Units: e023 (Satyr Shipyard), Hotkey (Hotkey)
+// Items: fgrg (Stone Token), Hotkey (Hotkey)
 {
 S
 }
@@ -42883,7 +42883,7 @@ Provides an additional source of gold income.|n|n|cffffcc00Limited to 4.|r
 }
 
 STRING 10391
-// Items: fgrg (Stone Token), Hotkey (Hotkey)
+// Items: gomn (Glyph of Omniscience), Hotkey (Hotkey)
 {
 S
 }
@@ -42907,7 +42907,7 @@ U
 }
 
 STRING 10395
-// Items: gomn (Glyph of Omniscience), Hotkey (Hotkey)
+// Items: rots (Scepter of the Sea), Hotkey (Hotkey)
 {
 S
 }
@@ -43297,7 +43297,7 @@ Craft Tiny Divine Golems.
 }
 
 STRING 10485
-// Items: rots (Scepter of the Sea), Hotkey (Hotkey)
+// Items: I05Y (Second Profession), Hotkey (Hotkey)
 {
 S
 }
@@ -43627,7 +43627,7 @@ STRING 10572
 }
 
 STRING 10573
-// Items: I05Y (Second Profession), Hotkey (Hotkey)
+// Items: I065 (Naga Ruins (Sunken Kalimdor)), Hotkey (Hotkey)
 {
 S
 }
@@ -43849,7 +43849,7 @@ Magical Filler
 }
 
 STRING 10620
-// Abilities: A1G4 (Orb of Annihilation), Hotkey (Hotkey - Normal)
+// Abilities: A1G4 (Orb of Annihilation), Unhotkey (Hotkey - Turn Off)
 {
 W
 }
@@ -44209,7 +44209,7 @@ D
 }
 
 STRING 10742
-// Items: I065 (Naga Ruins (Sunken Kalimdor)), Hotkey (Hotkey)
+// Items: I06F (Naga), Hotkey (Hotkey)
 {
 S
 }
@@ -44407,7 +44407,7 @@ L
 }
 
 STRING 10779
-// Items: I06F (Naga), Hotkey (Hotkey)
+// Items: I06Q (Loremaster), Hotkey (Hotkey)
 {
 S
 }
@@ -44587,19 +44587,19 @@ The Farmer uses his knowledge to craft a Tiny Barn.
 }
 
 STRING 10850
-// Abilities: A1G4 (Orb of Annihilation), Unhotkey (Hotkey - Turn Off)
-{
-W
-}
-
-STRING 10851
 // Abilities: A1GZ (Wolf Form), Hotkey (Hotkey - Normal)
 {
 W
 }
 
+STRING 10851
+// Abilities: A1HR (Healing Wave), Hotkey (Hotkey - Normal)
+{
+W
+}
+
 STRING 10854
-// Items: I06Q (Loremaster), Hotkey (Hotkey)
+// Items: I08U (Boards), Hotkey (Hotkey)
 {
 S
 }
@@ -44611,7 +44611,7 @@ C
 }
 
 STRING 10858
-// Abilities: A1HR (Healing Wave), Hotkey (Hotkey - Normal)
+// Abilities: A1L6 (+1 Agility), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -44839,19 +44839,19 @@ G
 }
 
 STRING 10900
-// Items: I08U (Boards), Hotkey (Hotkey)
-{
-S
-}
-
-STRING 10901
 // Items: I097 (Craft Boards), Hotkey (Hotkey)
 {
 S
 }
 
-STRING 10902
+STRING 10901
 // Items: I09H (Item Locker), Hotkey (Hotkey)
+{
+S
+}
+
+STRING 10902
+// Items: I09Q (Troll), Hotkey (Hotkey)
 {
 S
 }
@@ -44995,7 +44995,7 @@ Creates a Gnome Turret.
 }
 
 STRING 10927
-// Items: I09Q (Troll), Hotkey (Hotkey)
+// Items: I0B0 (Summon Red Dragon), Hotkey (Hotkey)
 {
 S
 }
@@ -45343,7 +45343,7 @@ STRING 11015
 }
 
 STRING 11019
-// Items: I0B0 (Summon Red Dragon), Hotkey (Hotkey)
+// Items: I0AL (Summon Green Dragon), Hotkey (Hotkey)
 {
 S
 }
@@ -45691,7 +45691,7 @@ Conjures a pillar of flame that burns ground units for <A01W,DataA1> damage a se
 }
 
 STRING 11135
-// Abilities: A1L6 (+1 Agility), Hotkey (Hotkey - Normal)
+// Abilities: A1NF (Spell Shield), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -45805,7 +45805,7 @@ Further increases the armor, hit points, number of targets and damage of Enginee
 }
 
 STRING 11169
-// Abilities: A1NF (Spell Shield), Hotkey (Hotkey - Normal)
+// Abilities: A1OD (Mark 1), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -46507,7 +46507,7 @@ Reveals an area of the map. |nDetects invisible units. |nLasts <A096,Dur1> secon
 }
 
 STRING 11442
-// Items: I0AL (Summon Green Dragon), Hotkey (Hotkey)
+// Items: I0AM (Summon Black Dragon), Hotkey (Hotkey)
 {
 S
 }
@@ -46651,19 +46651,19 @@ Anathemus,Boulderheart,Fozruk,Gormungan,Grimungous,Baron Kazum,Kashoch the Reave
 }
 
 STRING 11472
-// Abilities: A1OD (Mark 1), Hotkey (Hotkey - Normal)
-{
-W
-}
-
-STRING 11473
 // Abilities: A1Q8 (Magical Creep Summoner), Hotkey (Hotkey - Normal)
 {
 W
 }
 
-STRING 11474
+STRING 11473
 // Abilities: A1QP (Sleep to Next Noon), Hotkey (Hotkey - Normal)
+{
+W
+}
+
+STRING 11474
+// Abilities: A1YG (Summon Creep), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -47107,13 +47107,13 @@ E
 }
 
 STRING 11708
-// Abilities: A1YG (Summon Creep), Hotkey (Hotkey - Normal)
+// Abilities: A1Z5 (Parry), Hotkey (Hotkey - Normal)
 {
 W
 }
 
 STRING 11709
-// Items: I0AM (Summon Black Dragon), Hotkey (Hotkey)
+// Items: I0AN (Summon Bronze Dragon), Hotkey (Hotkey)
 {
 S
 }
@@ -47515,7 +47515,7 @@ Summon Siege Golem
 }
 
 STRING 11858
-// Abilities: A1Z5 (Parry), Hotkey (Hotkey - Normal)
+// Abilities: A24P (Dig Up), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -47896,7 +47896,7 @@ A small cluster of tropical landmasses located off the southeastern coast of Dur
 }
 
 STRING 11994
-// Abilities: A24P (Dig Up), Hotkey (Hotkey - Normal)
+// Abilities: A03K (Carrion Swarm), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -47929,7 +47929,7 @@ The former home of the Darkspear tribe of jungle trolls but nor reigned by the M
 }
 
 STRING 12000
-// Abilities: A03K (Carrion Swarm), Hotkey (Hotkey - Normal)
+// Abilities: A0SL (Carrion Swarm), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -49861,7 +49861,7 @@ T
 }
 
 STRING 13856
-// Abilities: A0SL (Carrion Swarm), Hotkey (Hotkey - Normal)
+// Abilities: A26B (Next Tile), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -50305,7 +50305,7 @@ Build Demon Shipyard
 }
 
 STRING 14055
-// Items: I0AN (Summon Bronze Dragon), Hotkey (Hotkey)
+// Items: I0B2 (Summon Blue Dragon), Hotkey (Hotkey)
 {
 S
 }
@@ -50473,7 +50473,7 @@ X
 }
 
 STRING 14111
-// Abilities: A26B (Next Tile), Hotkey (Hotkey - Normal)
+// Abilities: A0VQ (Increase Ability Level), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -51073,7 +51073,7 @@ Purchase Amulet of Martial Arts
 }
 
 STRING 14411
-// Items: I0B2 (Summon Blue Dragon), Hotkey (Hotkey)
+// Items: I0B3 (Summon Nether Dragon), Hotkey (Hotkey)
 {
 S
 }
@@ -51295,13 +51295,13 @@ R
 }
 
 STRING 14579
-// Abilities: A0VQ (Increase Ability Level), Hotkey (Hotkey - Normal)
+// Abilities: A0VV (Slot 2), Hotkey (Hotkey - Normal)
 {
 W
 }
 
 STRING 14580
-// Abilities: A0VV (Slot 2), Hotkey (Hotkey - Normal)
+// Abilities: A08X (Finish Construction), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -51553,7 +51553,7 @@ STRING 14726
 }
 
 STRING 14727
-// Items: I0B3 (Summon Nether Dragon), Hotkey (Hotkey)
+// Items: I0JQ (Craft Ice Shards), Hotkey (Hotkey)
 {
 S
 }
@@ -51643,13 +51643,13 @@ Black Drake
 }
 
 STRING 14876
-// Abilities: A08X (Finish Construction), Hotkey (Hotkey - Normal)
+// Upgrades: R00I (Cannibalize), Hotkey (Hotkey)
 {
 W
 }
 
 STRING 14877
-// Upgrades: R00I (Cannibalize), Hotkey (Hotkey)
+// Upgrades: R01Q (Cannibalize), Hotkey (Hotkey)
 {
 W
 }
@@ -51691,7 +51691,7 @@ R
 }
 
 STRING 14885
-// Upgrades: R01Q (Cannibalize), Hotkey (Hotkey)
+// Upgrades: R06D (Freezing Breath), Hotkey (Hotkey)
 {
 W
 }
@@ -51703,7 +51703,7 @@ R
 }
 
 STRING 14887
-// Upgrades: R06D (Freezing Breath), Hotkey (Hotkey)
+// Upgrades: R0B8 (Creature Carapace,Improved Creature Carapace,Advanced Creature Carapace), Hotkey (Hotkey)
 {
 W
 }
@@ -51763,7 +51763,7 @@ E
 }
 
 STRING 14899
-// Upgrades: R0B8 (Creature Carapace,Improved Creature Carapace,Advanced Creature Carapace), Hotkey (Hotkey)
+// Upgrades: R0CB (Burning Oil), Hotkey (Hotkey)
 {
 W
 }
@@ -51787,13 +51787,13 @@ R
 }
 
 STRING 14907
-// Upgrades: R0CB (Burning Oil), Hotkey (Hotkey)
+// Upgrades: R0CS (Ensnare), Hotkey (Hotkey)
 {
 W
 }
 
 STRING 14908
-// Upgrades: R0CS (Ensnare), Hotkey (Hotkey)
+// Upgrades: R0EO (Ensnare), Hotkey (Hotkey)
 {
 W
 }
@@ -51919,7 +51919,7 @@ Clans
 }
 
 STRING 15086
-// Upgrades: R0EO (Ensnare), Hotkey (Hotkey)
+// Upgrades: R07U (Freezing Breath), Hotkey (Hotkey)
 {
 W
 }
@@ -53683,7 +53683,7 @@ STRING 16859
 }
 
 STRING 16860
-// Items: I0JQ (Craft Ice Shards), Hotkey (Hotkey)
+// Items: I0NM (Inscriptor), Hotkey (Hotkey)
 {
 S
 }
@@ -53701,13 +53701,13 @@ C
 }
 
 STRING 16879
-// Units: n0CC (Dummy), Name (Name)
+// Units: n0CE (Dummy), Name (Name)
 {
 Dummy
 }
 
 STRING 16880
-// Units: n0CE (Dummy), Name (Name)
+// Units: h0T4 (Dummy), Name (Name)
 {
 Dummy
 }
@@ -53791,7 +53791,7 @@ O
 }
 
 STRING 16918
-// Items: I0NM (Inscriptor), Hotkey (Hotkey)
+// Items: I0OT (Summon Guard of the Old Gods), Hotkey (Hotkey)
 {
 S
 }
@@ -53977,7 +53977,7 @@ C
 }
 
 STRING 17004
-// Items: I0OT (Summon Guard of the Old Gods), Hotkey (Hotkey)
+// Items: I0RR (-1 Agility), Hotkey (Hotkey)
 {
 S
 }
@@ -54043,7 +54043,7 @@ Serves as a drop-off point for harvested lumber. |nAlso contains upgrades for im
 }
 
 STRING 17296
-// Items: I0RR (-1 Agility), Hotkey (Hotkey)
+// Items: I0WN (Cook), Hotkey (Hotkey)
 {
 S
 }
@@ -54415,7 +54415,7 @@ Equips the sword which allows only melee attacks.
 }
 
 STRING 17362
-// Items: I0WN (Cook), Hotkey (Hotkey)
+// Items: I0WX (Fisherman), Hotkey (Hotkey)
 {
 S
 }
@@ -54523,7 +54523,7 @@ STRING 17397
 }
 
 STRING 17400
-// Items: I0WX (Fisherman), Hotkey (Hotkey)
+// Items: I13G (Tome of Armor), Hotkey (Hotkey)
 {
 S
 }
@@ -55453,7 +55453,7 @@ Boards
 }
 
 STRING 17811
-// Items: I13G (Tome of Armor), Hotkey (Hotkey)
+// Items: I16D (Craft Firehand Gauntlets), Hotkey (Hotkey)
 {
 S
 }
@@ -55711,7 +55711,7 @@ Nocturnal
 }
 
 STRING 18126
-// Items: I16D (Craft Firehand Gauntlets), Hotkey (Hotkey)
+// Items: I18B (Scepter of the Cult), Hotkey (Hotkey)
 {
 S
 }
@@ -56005,7 +56005,7 @@ STRING 18706
 }
 
 STRING 18734
-// Items: I18B (Scepter of the Cult), Hotkey (Hotkey)
+// Items: I19U (Spade), Hotkey (Hotkey)
 {
 S
 }
@@ -56872,7 +56872,7 @@ Mana Regeneration
 }
 
 STRING 18995
-// Items: I19U (Spade), Hotkey (Hotkey)
+// Abilities: ACtc (Slam), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -57406,7 +57406,7 @@ E
 }
 
 STRING 19665
-// Abilities: ACtc (Slam), Hotkey (Hotkey - Normal)
+// Abilities: A026 (Shroud of Protection), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -57802,7 +57802,7 @@ E
 }
 
 STRING 19937
-// Abilities: A026 (Shroud of Protection), Hotkey (Hotkey - Normal)
+// Abilities: A0AY (Convert Into Naga), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -57988,7 +57988,7 @@ Y
 }
 
 STRING 20037
-// Abilities: A0AY (Convert Into Naga), Hotkey (Hotkey - Normal)
+// Abilities: A0DC (Play Clan Sound), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -58078,13 +58078,13 @@ P
 }
 
 STRING 20070
-// Abilities: A0DC (Play Clan Sound), Hotkey (Hotkey - Normal)
+// Abilities: A0PQ (Dark Summoning), Hotkey (Hotkey - Normal)
 {
 S
 }
 
 STRING 20071
-// Abilities: A0PQ (Dark Summoning), Hotkey (Hotkey - Normal)
+// Abilities: A0W7 (Slide), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -58327,7 +58327,7 @@ Y
 }
 
 STRING 20146
-// Abilities: A0W7 (Slide), Hotkey (Hotkey - Normal)
+// Abilities: A0XR (Club Strike), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -60433,7 +60433,7 @@ STRING 21375
 }
 
 STRING 21381
-// Abilities: A0XR (Club Strike), Hotkey (Hotkey - Normal)
+// Abilities: A1H2 (Bear Form), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -61087,7 +61087,7 @@ Eredar Sorcerer Master Training
 }
 
 STRING 22403
-// Abilities: A1H2 (Bear Form), Hotkey (Hotkey - Normal)
+// Abilities: A1L9 (-1 Agility), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -61897,7 +61897,7 @@ Massive Dragon Egg.
 }
 
 STRING 22690
-// Abilities: A1L9 (-1 Agility), Hotkey (Hotkey - Normal)
+// Abilities: A1OH (Transfer), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -61969,31 +61969,31 @@ Summon Blue Dragon
 }
 
 STRING 22714
-// Abilities: A1OH (Transfer), Hotkey (Hotkey - Normal)
-{
-S
-}
-
-STRING 22715
 // Abilities: A1X5 (Stop), Hotkey (Hotkey - Normal)
 {
 S
 }
 
-STRING 22716
+STRING 22715
 // Abilities: A1XO (Randomize Skin), Hotkey (Hotkey - Normal)
 {
 S
 }
 
-STRING 22717
+STRING 22716
 // Abilities: A0WS (Herbalism - Doctor), Hotkey (Hotkey - Normal)
 {
 S
 }
 
-STRING 22718
+STRING 22717
 // Abilities: A0WN (Dragon Breeding - Doctor), Hotkey (Hotkey - Normal)
+{
+S
+}
+
+STRING 22718
+// Abilities: A0WO (Alchemy - Doctor), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -62316,7 +62316,7 @@ E
 }
 
 STRING 23064
-// Abilities: A0WO (Alchemy - Doctor), Hotkey (Hotkey - Normal)
+// Abilities: A0WY (Necromancy - Doctor), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -62874,7 +62874,7 @@ Staff of Teleportation
 }
 
 STRING 23843
-// Abilities: A0WY (Necromancy - Doctor), Hotkey (Hotkey - Normal)
+// Abilities: A0YH (Scribing - Doctor), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -63924,7 +63924,7 @@ Well
 }
 
 STRING 24843
-// Abilities: A0YH (Scribing - Doctor), Hotkey (Hotkey - Normal)
+// Abilities: A0YL (Enchanting - Doctor), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -64368,7 +64368,7 @@ Revive Captain
 }
 
 STRING 25383
-// Abilities: A0YL (Enchanting - Doctor), Hotkey (Hotkey - Normal)
+// Abilities: A0ZK (Armoring - Doctor), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -64632,7 +64632,7 @@ D
 }
 
 STRING 25611
-// Abilities: A0ZK (Armoring - Doctor), Hotkey (Hotkey - Normal)
+// Abilities: A107 (Weaponsmithing - Doctor), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -64938,7 +64938,7 @@ Golden Claw
 }
 
 STRING 26168
-// Abilities: A107 (Weaponsmithing - Doctor), Hotkey (Hotkey - Normal)
+// Abilities: A109 (Inscription - Doctor), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -65142,7 +65142,7 @@ Build Wall
 }
 
 STRING 26251
-// Abilities: A109 (Inscription - Doctor), Hotkey (Hotkey - Normal)
+// Abilities: A10B (Warlockery - Doctor), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -65202,7 +65202,7 @@ Upgrade to Advanced Dragon's Reach
 }
 
 STRING 26431
-// Abilities: A10B (Warlockery - Doctor), Hotkey (Hotkey - Normal)
+// Abilities: A10H (Archaeology - Doctor), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -65760,19 +65760,19 @@ STRING 26722
 }
 
 STRING 26730
-// Abilities: A10H (Archaeology - Doctor), Hotkey (Hotkey - Normal)
-{
-S
-}
-
-STRING 26853
 // Abilities: A10T (Runeforging - Doctor), Hotkey (Hotkey - Normal)
 {
 S
 }
 
-STRING 26862
+STRING 26853
 // Abilities: A10X (Jewelcrafting - Doctor), Hotkey (Hotkey - Normal)
+{
+S
+}
+
+STRING 26862
+// Abilities: A114 (Flame Storm), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -66162,7 +66162,7 @@ G
 }
 
 STRING 27633
-// Abilities: A114 (Flame Storm), Hotkey (Hotkey - Normal)
+// Abilities: A17L (Witch Doctor - Doctor), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -66198,7 +66198,7 @@ Research Cluster Rockets
 }
 
 STRING 27793
-// Abilities: A17L (Witch Doctor - Doctor), Hotkey (Hotkey - Normal)
+// Abilities: A17N (Loremastery - Doctor), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -67044,7 +67044,7 @@ Gives extra damage to the attacks of nearby friendly units.
 }
 
 STRING 28168
-// Abilities: A17N (Loremastery - Doctor), Hotkey (Hotkey - Normal)
+// Abilities: A1BF (Sorcery - Doctor), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -67236,7 +67236,7 @@ Train Ballista
 }
 
 STRING 28420
-// Abilities: A1BF (Sorcery - Doctor), Hotkey (Hotkey - Normal)
+// Abilities: A1NT (Sculpting - Doctor), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -68388,7 +68388,7 @@ Submerged Lady Vashj
 }
 
 STRING 29678
-// Abilities: A1NT (Sculpting - Doctor), Hotkey (Hotkey - Normal)
+// Abilities: A1ZF (Merchant - Doctor), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -68472,7 +68472,7 @@ Craft Shield of Honor
 }
 
 STRING 30023
-// Abilities: A1ZF (Merchant - Doctor), Hotkey (Hotkey - Normal)
+// Abilities: A208 (Hunting - Doctor), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -68682,7 +68682,7 @@ STRING 30461
 }
 
 STRING 30463
-// Abilities: A208 (Hunting - Doctor), Hotkey (Hotkey - Normal)
+// Abilities: A20T (Farming - Doctor), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -68760,7 +68760,7 @@ E
 }
 
 STRING 30703
-// Abilities: A20T (Farming - Doctor), Hotkey (Hotkey - Normal)
+// Abilities: A20Y (Engineering - Doctor), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -68802,7 +68802,7 @@ P
 }
 
 STRING 30800
-// Abilities: A20Y (Engineering - Doctor), Hotkey (Hotkey - Normal)
+// Abilities: A21G (Captain - Doctor), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -69174,7 +69174,7 @@ STRING 30933
 }
 
 STRING 30934
-// Abilities: A21G (Captain - Doctor), Hotkey (Hotkey - Normal)
+// Abilities: A25W (Astromancy - Doctor), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -70230,7 +70230,7 @@ Train Coral Golem
 }
 
 STRING 31525
-// Abilities: A25W (Astromancy - Doctor), Hotkey (Hotkey - Normal)
+// Abilities: A261 (Demolishing - Doctor), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -70800,7 +70800,7 @@ Djinn
 }
 
 STRING 32016
-// Abilities: A261 (Demolishing - Doctor), Hotkey (Hotkey - Normal)
+// Abilities: A268 (Taming - Doctor), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -70998,7 +70998,7 @@ STRING 32275
 }
 
 STRING 32279
-// Abilities: A268 (Taming - Doctor), Hotkey (Hotkey - Normal)
+// Abilities: A07Z (Spell Steal), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -71196,7 +71196,7 @@ A dummy which can be used for training.
 }
 
 STRING 32477
-// Units: h0T4 (Dummy), Name (Name)
+// Units: h02M (Dummy), Name (Name)
 {
 Dummy
 }
@@ -71376,7 +71376,7 @@ A lovely pet.
 }
 
 STRING 32523
-// Abilities: A07Z (Spell Steal), Hotkey (Hotkey - Normal)
+// Abilities: A07Z (Spell Steal), Unhotkey (Hotkey - Turn Off)
 {
 S
 }
@@ -71574,7 +71574,7 @@ STRING 32557
 }
 
 STRING 32579
-// Abilities: A07Z (Spell Steal), Unhotkey (Hotkey - Turn Off)
+// Abilities: A0X1 (Slot 6), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -72606,7 +72606,7 @@ STRING 33301
 }
 
 STRING 33342
-// Abilities: A0X1 (Slot 6), Hotkey (Hotkey - Normal)
+// Abilities: A03N (Matching Class), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -72732,7 +72732,7 @@ Research Rain of Fire
 }
 
 STRING 33423
-// Abilities: A03N (Matching Class), Hotkey (Hotkey - Normal)
+// Abilities: A08M (Sentinel), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -72750,7 +72750,7 @@ L
 }
 
 STRING 33428
-// Abilities: A08M (Sentinel), Hotkey (Hotkey - Normal)
+// Abilities: A01I (Wind Gust), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -73344,7 +73344,7 @@ Train Troll Tigershark Rider
 }
 
 STRING 33715
-// Abilities: A01I (Wind Gust), Hotkey (Hotkey - Normal)
+// Abilities: A01J (Thieving - Doctor), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -74646,7 +74646,7 @@ D
 }
 
 STRING 34215
-// Abilities: A01J (Thieving - Doctor), Hotkey (Hotkey - Normal)
+// Upgrades: R00F (Banshee Adept Training,Banshee Master Training), Hotkey (Hotkey)
 {
 S
 }
@@ -75300,7 +75300,7 @@ STRING 34709
 }
 
 STRING 34728
-// Upgrades: R00F (Banshee Adept Training,Banshee Master Training), Hotkey (Hotkey)
+// Upgrades: R093 (Flak Cannons), Hotkey (Hotkey)
 {
 S
 }
@@ -75354,7 +75354,7 @@ C
 }
 
 STRING 34780
-// Upgrades: R093 (Flak Cannons), Hotkey (Hotkey)
+// Upgrades: R0GP (Chaos), Hotkey (Hotkey)
 {
 S
 }
@@ -76914,7 +76914,7 @@ Provides an additional source of gold income.|n|n|cffffcc00Limited to 4.|r
 }
 
 STRING 35395
-// Upgrades: R0GP (Chaos), Hotkey (Hotkey)
+// Upgrades: R0I1 (Submerge), Hotkey (Hotkey)
 {
 S
 }
@@ -77184,7 +77184,7 @@ P
 }
 
 STRING 35575
-// Upgrades: R0I1 (Submerge), Hotkey (Hotkey)
+// Upgrades: R06L (Ensnare), Hotkey (Hotkey)
 {
 S
 }
@@ -80928,7 +80928,7 @@ STRING 36360
 }
 
 STRING 36361
-// Upgrades: R06L (Ensnare), Hotkey (Hotkey)
+// Upgrades: R088 (Flak Cannons), Hotkey (Hotkey)
 {
 S
 }
@@ -101736,7 +101736,7 @@ Reflection
 }
 
 STRING 48172
-// Units: h02M (Dummy), Name (Name)
+// Destructibles: B00H (Dummy), Name (Name)
 {
 Dummy
 }
